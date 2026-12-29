@@ -1,330 +1,432 @@
 
 # EQUIPMENT AND RESOURCE REQUIREMENTS
 
-## ALGURAWY CYBERHUB ACADEMY
+## Cybersecurity Awareness, Digital Literacy and Workplace Productivity
 
-**Programme Code:** ACH-TRN-001  
-**Programme Title:** Cybersecurity Awareness and Digital Safety  
-**Duration:** 2 Working Days  
-**Delivery Mode:** 100% Physical, Face-to-Face  
-**Programme Level:** Beginner  
-**Recommended Class Size:** 20–25 Participants  
-**Training Provider:** ALGURAWY CYBERHUB ACADEMY  
-**Version:** 1.0
-
----
-
-## 1. PURPOSE
-
-This document defines the equipment, software, facilities, training materials and operational resources required to deliver the Cybersecurity Awareness and Digital Safety programme.
-
-It provides a standard procurement and preparation reference for the academy when organising training for government institutions, NGOs, corporate organisations, educational institutions, NYSC participants and members of the general public.
-
-The requirements are designed to support practical training for participants with little or no IT background.
-
-## 2. TRAINING EQUIPMENT REQUIREMENTS
-
-### 2.1 Computing Equipment
-
-| Equipment | Minimum Quantity | Recommended Quantity | Purpose |
-|---|---:|---:|---|
-| Desktop computers or laptops | 10 | 25 | Practical exercises and demonstrations |
-| Facilitator laptop | 1 | 1 | Training presentation and demonstrations |
-| Laboratory assistant laptop | 1 | 1 | Technical support |
-| Smartphones (Android/iOS) | 5 | 10 | Smartphone security demonstrations |
-| External storage device | 1 | 2 | Transfer of approved offline training materials |
-| Wireless mouse | 2 | 5 | Facilitator and shared workstation use |
-| Computer headsets | 5 | 10 | Multimedia demonstrations where required |
-
-**Important:** The recommended arrangement is one computer per participant. Where this is not possible, participants may work in pairs or small groups.
-
-No participant should be excluded because they do not own a laptop or smartphone.
-
-### 2.2 Presentation Equipment
-
-| Equipment | Minimum Quantity | Purpose |
-|---|---:|---|
-| Multimedia projector | 1 | Display training slides and demonstrations |
-| Projector screen | 1 | Presentation display |
-| HDMI cables and adapters | 2 | Connect training devices |
-| Wireless presenter | 1 | Control presentations |
-| Whiteboard | 1 | Explanations and discussions |
-| Whiteboard markers | 4 | Instructional activities |
-| Extension sockets | 4 | Equipment power distribution |
-
-### 2.3 Power and Connectivity
-
-| Resource | Minimum Requirement | Purpose |
-|---|---|---|
-| Electricity supply | Reliable power | Training equipment |
-| Backup power | Suitable generator or inverter | Continuity during power interruptions |
-| Internet connection | Available where possible | Demonstrations and approved online activities |
-| Wi-Fi router | 1 | Training connectivity |
-| Mobile hotspot | 1 | Backup internet connectivity |
-| Charging points | Sufficient for shared equipment | Device charging |
-| Surge protection | Appropriate protection for equipment | Electrical safety |
-
-Internet connectivity should not be a mandatory condition for completing the programme. Offline alternatives must be prepared for all essential activities.
-
-## 3. SOFTWARE AND DIGITAL RESOURCES
-
-The programme should prioritise built-in operating system features and trusted, accessible tools.
-
-| Software or Resource | Purpose | Requirement |
-|---|---|---|
-| Windows Security / Microsoft Defender | Demonstrate basic Windows security features | Built into supported Windows installations |
-| Google Chrome, Microsoft Edge or Firefox | Browser safety demonstrations | At least one supported browser |
-| Microsoft Word or compatible office software | Incident reporting and documentation | One available option |
-| PDF reader | Access digital workbooks | One available option |
-| Password manager demonstration environment | Explain password management | Use synthetic demonstration credentials |
-| Authentication application | Demonstrate MFA concepts | Optional; use demonstration accounts |
-| Presentation software | Deliver instructional sessions | PowerPoint or compatible alternative |
-| Spreadsheet software | Practical assessment and record keeping | Excel or compatible alternative |
-
-### Software Safety Requirements
-
-1. Use legitimate and properly licensed software.
-2. Prefer built-in operating system security features.
-3. Download applications only from official sources.
-4. Do not install unverified applications.
-5. Do not use actual participant credentials during demonstrations.
-6. Do not install malware or malicious demonstration files.
-7. Keep training devices updated.
-8. Verify all demonstration tools before training begins.
-
-## 4. TRAINING MATERIALS AND CONSUMABLES
-
-| Material | Recommended Quantity | Purpose |
-|---|---:|---|
-| Participant workbook | 25 copies | Participant learning and exercises |
-| Practical laboratory worksheets | 25 sets | Laboratory documentation |
-| Printed quick-reference guide | 25 copies | Post-training reference |
-| Attendance register | 2 copies | Participant attendance |
-| Pre-training assessment sheets | 25 copies | Diagnostic assessment |
-| Post-training assessment sheets | 25 copies | Learning evaluation |
-| Practical assessment forms | 25 copies | Competency assessment |
-| Participant feedback forms | 25 copies | Programme evaluation |
-| Pens | 30 | Writing and assessment |
-| Writing pads | 25 | Participant notes |
-| Name tags | 25 | Participant identification |
-| Flip-chart papers | 10 sheets | Group activities |
-| Certificate paper | As required | Participant certification |
-
-Digital copies may be provided where appropriate, but printed alternatives should remain available.
-
-## 5. FACILITY REQUIREMENTS
-
-The training venue should meet the following minimum requirements:
-
-| Facility | Requirement |
+| Document Control | Details |
 |---|---|
-| Training hall | Adequate space for 20–25 participants |
-| Seating | Comfortable chairs and tables |
-| Lighting | Sufficient lighting |
-| Ventilation | Adequate ventilation or air conditioning |
-| Power supply | Safe and sufficient electrical outlets |
-| Projection | Clear visibility of the presentation screen |
-| Internet | Connectivity where available |
-| Accessibility | Reasonable access for participants with disabilities |
-| Washrooms | Accessible and hygienic facilities |
-| Break area | Suitable refreshment arrangements |
-| Security | Secure environment for training equipment |
-
-## 6. RECOMMENDED COMPUTER SPECIFICATIONS
-
-For the basic practical exercises, the following specifications are recommended.
-
-| Component | Minimum Recommendation |
-|---|---|
-| Operating System | Supported Windows 10 or Windows 11 installation |
-| Processor | Dual-core processor or better |
-| RAM | 4 GB minimum; 8 GB recommended |
-| Storage | 128 GB available storage or better |
-| Browser | Updated Chrome, Edge or Firefox |
-| Display | 1366 × 768 or higher |
-| Network | Wi-Fi or Ethernet connectivity |
-| Security | Updated built-in security protection |
-
-The programme does not require high-performance computers because it does not involve advanced penetration testing, malware analysis or resource-intensive cybersecurity applications.
-
-Devices should use supported operating systems and receive applicable security updates.
-
-## 7. SMARTPHONE REQUIREMENTS
-
-Participants may use Android or iOS smartphones.
-
-Recommended features include:
-
-- Screen lock functionality.
-- Operating system security updates.
-- Application permission controls.
-- Browser access.
-- Internet connectivity where available.
-- Basic device security settings.
-
-Participants should not be required to install unfamiliar applications or grant unnecessary permissions.
-
-Where participants do not have smartphones, academy-provided demonstration devices should be used.
-
-## 8. OFFLINE TRAINING RESOURCES
-
-The academy must maintain an offline training package to ensure continuity when internet connectivity is unavailable.
-
-The offline package should include:
-
-1. Training presentation slides.
-2. Participant workbook.
-3. Practical laboratory instructions.
-4. Simulated phishing email examples.
-5. Simulated SMS and WhatsApp scam examples.
-6. Sample suspicious website addresses.
-7. Screenshots of browser security indicators.
-8. Sample password assessment exercises.
-9. Device security screenshots.
-10. Sample data classification exercises.
-11. Simulated cybersecurity incident scenarios.
-12. Incident reporting templates.
-13. Pre-training and post-training assessment materials.
-
-All sample data must be synthetic or appropriately authorised.
-
-## 9. EQUIPMENT PREPARATION CHECKLIST
-
-### 9.1 Before Training
-
-- [ ] Confirm the training venue.
-- [ ] Confirm the number of registered participants.
-- [ ] Inspect all available computers.
-- [ ] Check smartphone demonstration devices.
-- [ ] Test the projector and screen.
-- [ ] Check HDMI cables and adapters.
-- [ ] Test internet connectivity.
-- [ ] Prepare backup power arrangements.
-- [ ] Verify installed software.
-- [ ] Update supported operating systems and browsers.
-- [ ] Prepare offline training resources.
-- [ ] Print participant workbooks.
-- [ ] Prepare laboratory worksheets.
-- [ ] Prepare assessment materials.
-- [ ] Test all practical demonstrations.
-- [ ] Prepare attendance and feedback registers.
-
-### 9.2 During Training
-
-- [ ] Monitor equipment functionality.
-- [ ] Assist participants experiencing technical difficulties.
-- [ ] Maintain safe electrical connections.
-- [ ] Ensure participants use approved training materials.
-- [ ] Monitor device and account privacy.
-- [ ] Maintain access to offline resources.
-
-### 9.3 After Training
-
-- [ ] Collect academy-owned equipment.
-- [ ] Secure training devices.
-- [ ] Remove temporary synthetic participant data where appropriate.
-- [ ] Secure assessment records.
-- [ ] Check all equipment for damage.
-- [ ] Record equipment faults.
-- [ ] Back up authorised training documentation.
-- [ ] Prepare equipment for the next delivery.
-
-## 10. EQUIPMENT RESPONSIBILITY MATRIX
-
-| Resource | Responsible Person |
-|---|---|
-| Training computers | Training Coordinator |
-| Smartphones | Training Coordinator / Laboratory Assistant |
-| Projector and presentation equipment | Lead Facilitator |
-| Internet connectivity | Training Coordinator |
-| Training software | Laboratory Assistant |
-| Participant workbooks | Administrative Support |
-| Assessment materials | Lead Facilitator |
-| Attendance register | Administrative Support |
-| Training venue | Training Coordinator |
-| Equipment inventory | Training Coordinator |
-
-## 11. EQUIPMENT PROCUREMENT PRIORITIES
-
-For academy-owned training equipment, procurement should follow three priorities.
-
-### Priority 1: Essential Equipment
-
-- Laptop or desktop computers.
-- Projector.
-- Projection screen.
-- Router.
-- Power backup.
-- Extension sockets.
-- Training workbooks.
-- Basic presentation accessories.
-
-### Priority 2: Practical Training Support
-
-- Android demonstration smartphones.
-- Additional computers.
-- External storage devices.
-- Wireless presenters.
-- Headsets.
-- Printing equipment.
-- Additional charging facilities.
-
-### Priority 3: Improved Training Infrastructure
-
-- Dedicated computer laboratory.
-- Additional training devices.
-- Improved internet connectivity.
-- Networked presentation equipment.
-- Additional backup power capacity.
-- Accessible training facility improvements.
-
-Procurement quantities should be adjusted to the expected participant population and the academy's delivery budget.
-
-## 12. CLIENT-PROVIDED EQUIPMENT ARRANGEMENTS
-
-Where the programme is delivered under an institutional or corporate training contract, ALGURAWY CYBERHUB ACADEMY may agree with the client on the provision of selected resources.
-
-The client may provide:
-
-- Training venue.
-- Participant computers.
-- Internet connectivity.
-- Projector and screen.
-- Electrical infrastructure.
-- Participant refreshments.
-
-ALGURAWY CYBERHUB ACADEMY remains responsible for confirming that the equipment is suitable before training begins.
-
-All equipment responsibilities should be documented in the training agreement or approved deployment plan.
-
-## 13. HEALTH, SAFETY AND EQUIPMENT SECURITY
-
-The academy should ensure that:
-
-1. Electrical connections are safe.
-2. Extension sockets are not overloaded.
-3. Training devices are protected against unauthorised access.
-4. Equipment is secured when not in use.
-5. Personal devices are handled only with participant permission.
-6. Demonstration accounts contain no real confidential information.
-7. Training data is not retained unnecessarily.
-8. Any lost or damaged academy equipment is documented.
-9. Participants receive instructions on responsible equipment handling.
-
-## 14. DOCUMENT CONTROL
-
-| Field | Description |
-|---|---|
-| Document Title | Equipment and Resource Requirements |
 | Programme Code | ACH-TRN-001 |
-| Programme Title | Cybersecurity Awareness and Digital Safety |
-| Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
-| Training Division | ALGURAWY CYBERHUB ACADEMY |
-| Version | 1.0 |
-| Status | Programme Development |
-| Review Cycle | Annually or when equipment requirements change |
+| Document Code | ACH-TRN-001-DOC-006 |
+| Document Title | Equipment and Resource Requirements |
+| Training Provider | ALGURAWY CYBERHUB ACADEMY |
+| Parent Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
+| Version | 2.0 |
+| Delivery Mode | Physical, Face-to-Face |
+| Programme Duration | Two Working Days |
+| Recommended Class Size | 20–25 Participants |
+| Document Status | Approved Programme Document |
 
 ---
 
-**ALGURAWY CYBERHUB ACADEMY**  
-*Learn · Build · Secure*
+## 1. INTRODUCTION
+
+This document defines the minimum equipment, software, infrastructure and learning resources required to deliver the ALGURAWY CYBERHUB ACADEMY programme:
+
+**Cybersecurity Awareness, Digital Literacy and Workplace Productivity.**
+
+The programme is designed for beginner-level participants and requires a practical learning environment in which participants can use computers, access digital applications, complete guided exercises and demonstrate basic cybersecurity practices.
+
+The equipment requirements are intended to support a professional, interactive and practical training experience.
+
+## 2. TRAINING ENVIRONMENT
+
+The training should be conducted in a suitable computer laboratory, ICT training centre or classroom equipped with the necessary facilities.
+
+The venue should accommodate the facilitator and participants comfortably.
+
+### 2.1 Recommended Classroom Capacity
+
+| Item | Requirement |
+|---|---|
+| Recommended Participants | 20–25 |
+| Facilitators | 1 lead facilitator |
+| Practical Assistants | 1 assistant for approximately every 15–20 participants, where available |
+| Training Duration | 9:00 AM – 4:00 PM daily |
+| Seating Arrangement | Classroom or practical workstation arrangement |
+| Power Supply | Reliable electricity with backup |
+| Internet | Stable broadband or mobile internet |
+| Display | Projector or large display screen |
+
+### 2.2 Recommended Classroom Layout
+
+The classroom should provide:
+
+- A visible facilitator demonstration area.
+- Adequate space for participant computers.
+- Clear visibility of the projector or display.
+- Safe access to electrical outlets.
+- Sufficient ventilation and lighting.
+- Space for group discussions and collaborative exercises.
+- Accessible seating and movement arrangements.
+
+## 3. COMPUTER AND HARDWARE REQUIREMENTS
+
+### 3.1 Participant Computers
+
+Each participant should have access to a computer or laptop for the practical exercises.
+
+| Specification | Minimum Requirement | Recommended Specification |
+|---|---|---|
+| Processor | Dual-core processor | Modern Intel Core i3 / AMD Ryzen 3 or better |
+| RAM | 4 GB | 8 GB or higher |
+| Storage | 128 GB available storage | 256 GB SSD or higher |
+| Operating System | Supported Windows, Linux or macOS version | Windows 11 or another supported operating system |
+| Display | Functional screen | 14-inch or larger |
+| Keyboard | Functional keyboard | Standard full-size or laptop keyboard |
+| Mouse | Touchpad or mouse | External mouse preferred |
+| Network | Wi-Fi or Ethernet | Stable Wi-Fi or Ethernet |
+
+The minimum specification is intended for the basic applications used in this programme. Devices should be tested before training to confirm that the required applications operate satisfactorily.
+
+### 3.2 Facilitator Computer
+
+The facilitator should have a dedicated computer capable of running:
+
+- Presentation software.
+- Web browsers.
+- Google Workspace applications.
+- Microsoft Office applications or compatible alternatives.
+- Demonstration files.
+- Assessment materials.
+- Training videos, where required.
+
+The facilitator computer should be connected to the projector or display.
+
+### 3.3 Additional Hardware
+
+| Equipment | Quantity | Purpose | Priority |
+|---|---:|---|---|
+| Participant laptops/desktops | 1 per participant | Practical exercises | Essential |
+| Facilitator laptop | 1 | Demonstrations and presentations | Essential |
+| Projector or large display | 1 | Visual demonstrations | Essential |
+| Wireless router | 1 or more | Internet connectivity | Essential where internet is used |
+| Extension sockets | As required | Safe power distribution | Essential |
+| Uninterruptible Power Supply (UPS) | 1 or more | Power protection | Recommended |
+| Backup power source | As required | Training continuity | Recommended |
+| External storage device | 1–2 | Offline backup of training materials | Recommended |
+| Printer | 1 | Printing assessment and learning materials | Optional |
+| Whiteboard or flip chart | 1 | Explanations and group activities | Recommended |
+| Markers and erasers | As required | Classroom instruction | Recommended |
+| Headphones | As required | Audio-based demonstrations | Optional |
+
+## 4. SOFTWARE AND DIGITAL APPLICATIONS
+
+The programme uses common workplace applications that participants can access without requiring advanced technical knowledge.
+
+### 4.1 Core Applications
+
+| Application Category | Primary Tool | Alternative |
+|---|---|---|
+| Web Browsing | Google Chrome | Microsoft Edge / Firefox |
+| Cloud Storage | Google Drive | OneDrive / Dropbox |
+| Word Processing | Google Docs | Microsoft Word / LibreOffice Writer |
+| Spreadsheets | Google Sheets | Microsoft Excel / LibreOffice Calc |
+| Presentations | Google Slides | Microsoft PowerPoint / LibreOffice Impress |
+| Digital Forms | Google Forms | Microsoft Forms or equivalent |
+| PDF Viewing | Browser PDF viewer | Adobe Acrobat Reader |
+| File Management | Windows File Explorer | Equivalent file manager |
+| Device Security | Windows Security | Built-in security tools of the operating system |
+| Mobile Device Security | Built-in Android or iOS security settings | Manufacturer-supported security features |
+
+Equivalent applications may be used where the primary tools are unavailable.
+
+### 4.2 Software Preparation
+
+Before the training begins, the technical support team should:
+
+1. Confirm that each computer has a supported operating system.
+2. Install or verify the required web browser.
+3. Confirm that document, spreadsheet and presentation applications are available.
+4. Test access to the relevant cloud platforms.
+5. Ensure that PDF files can be opened.
+6. Remove unnecessary temporary files where appropriate.
+7. Confirm that operating system security features are available.
+8. Verify that devices are functioning properly.
+9. Ensure that required updates and security protections are in place.
+10. Prepare offline alternatives for activities that depend on internet access.
+
+Participants should not be required to install unapproved software or disable security controls.
+
+## 5. INTERNET AND NETWORK REQUIREMENTS
+
+Internet access is required for selected activities involving cloud storage, online collaboration, digital forms and browser-based applications.
+
+### 5.1 Recommended Connectivity
+
+| Requirement | Minimum Provision | Recommended Provision |
+|---|---|---|
+| Internet Access | Stable mobile broadband or fixed connection | Reliable broadband |
+| Router | Functional wireless router | Business-grade or suitable high-capacity router |
+| Wi-Fi Coverage | Entire training room | Entire training room with adequate signal strength |
+| Bandwidth | Sufficient for basic browsing and cloud applications | Approximately 10–20 Mbps or higher, depending on concurrent use |
+| Backup Connectivity | Alternative mobile hotspot | Secondary internet provider or hotspot |
+| Network Security | WPA2 or stronger supported encryption | WPA3 where supported |
+
+The bandwidth figures are planning recommendations, not guaranteed platform requirements. Actual needs depend on the number of connected devices, simultaneous activity and network conditions.
+
+### 5.2 Network Preparation
+
+The technical support team should:
+
+- Configure the router before participants arrive.
+- Use a strong administrative password.
+- Avoid sharing the router's administrative credentials.
+- Use an appropriate Wi-Fi security configuration.
+- Provide participants with the approved training network details.
+- Avoid exposing the training network to unnecessary external access.
+- Test internet access from multiple participant devices.
+- Monitor network performance during training.
+
+A separate guest or training network is recommended where the venue supports it.
+
+Participants must not attempt to access network administration interfaces or modify network configurations without authorisation.
+
+## 6. PARTICIPANT LEARNING MATERIALS
+
+Each participant should receive access to the learning materials required for the programme.
+
+### 6.1 Recommended Materials
+
+| Material | Format | Purpose |
+|---|---|---|
+| Programme Overview | PDF / Printed | Introduces the programme. |
+| Course Curriculum | PDF / Printed | Explains modules and topics. |
+| Participant Workbook | Printed / Digital | Provides practical instructions and exercises. |
+| Laboratory Instructions | PDF / Markdown / Printed | Guides participants through practical activities. |
+| Assessment Sheets | Printed / Digital | Records practical performance. |
+| Sample Documents | Digital | Supports document creation exercises. |
+| Sample Spreadsheet Dataset | XLSX / CSV | Supports spreadsheet activities. |
+| Presentation Template | PPTX / Google Slides | Supports presentation development. |
+| Sample Digital Form | Google Forms / Equivalent | Supports digital data collection. |
+| Simulated Phishing Examples | PDF / Images | Supports safe threat recognition exercises. |
+| Incident Report Template | DOCX / PDF | Supports incident reporting exercises. |
+| Feedback Form | Printed / Digital | Collects participant evaluation. |
+
+### 6.2 Training Dataset Requirements
+
+All sample datasets should use fictional information.
+
+Examples may include:
+
+- Fictional employee names.
+- Invented departmental records.
+- Sample attendance information.
+- Simulated training registration records.
+- Fictional office inventory.
+- Mock workplace communication.
+- Simulated phishing messages.
+- Fictional cybersecurity incident records.
+
+The academy must not use real confidential organisational records or participants' sensitive personal information in practical demonstrations.
+
+## 7. FACILITATOR RESOURCES
+
+The lead facilitator should have the following resources before the programme begins:
+
+1. Approved programme overview.
+2. Approved course curriculum.
+3. Learning objectives.
+4. Training timetable.
+5. Training methodology.
+6. Facilitator manual.
+7. Day One facilitation guide.
+8. Day Two facilitation guide.
+9. Practical laboratory instructions.
+10. Presentation slides.
+11. Demonstration files.
+12. Participant attendance register.
+13. Assessment rubrics.
+14. Pre-training assessment.
+15. Post-training assessment.
+16. Participant feedback form.
+17. Certificate eligibility records.
+18. Emergency and incident-reporting contacts for the venue.
+
+All facilitators should review the materials before delivery.
+
+## 8. DAY-SPECIFIC EQUIPMENT AND RESOURCE REQUIREMENTS
+
+### 8.1 DAY ONE: DIGITAL LITERACY, PRODUCTIVITY AND CLOUD COLLABORATION
+
+| Training Activity | Required Equipment / Software |
+|---|---|
+| Digital Workspace and File Management | Participant computer, file manager and sample files |
+| Cloud Storage and Collaboration | Internet, browser and approved cloud storage platform |
+| Professional Document Creation | Google Docs, Microsoft Word or equivalent |
+| Spreadsheet and Basic Data Analysis | Google Sheets, Microsoft Excel or equivalent |
+| Professional Presentation Development | Google Slides, Microsoft PowerPoint or equivalent |
+| Digital Forms and Data Collection | Google Forms or equivalent |
+
+**Day One preparation checklist:**
+
+- [ ] Participant computers are operational.
+- [ ] File-management demonstration files are available.
+- [ ] Cloud platform access has been tested.
+- [ ] Sample document templates are ready.
+- [ ] Spreadsheet dataset is available.
+- [ ] Presentation template is available.
+- [ ] Digital form demonstration is prepared.
+- [ ] Internet connectivity has been tested.
+- [ ] Offline alternatives are available.
+
+### 8.2 DAY TWO: CYBERSECURITY AWARENESS AND DIGITAL SAFETY
+
+| Training Activity | Required Equipment / Software |
+|---|---|
+| Introduction to Cybersecurity and Digital Threats | Presentation slides and simulated threat examples |
+| Password Security and Account Protection | Sample password evaluation materials and demonstration accounts |
+| Phishing and Online Scam Detection | Simulated emails, screenshots and safe examples |
+| Smartphone and Computer Security | Participant devices and built-in security settings |
+| Safe Internet Browsing and Data Protection | Web browser and simulated browsing scenarios |
+| Cyber Incident Reporting and Response | Incident report template and scenario cards |
+
+**Day Two preparation checklist:**
+
+- [ ] Cybersecurity presentation is ready.
+- [ ] Password evaluation examples are prepared.
+- [ ] No actual participant passwords are requested.
+- [ ] Simulated phishing examples are available.
+- [ ] No live malicious links are included.
+- [ ] Device-security demonstration has been tested.
+- [ ] Safe browsing examples are prepared.
+- [ ] Incident-reporting templates are available.
+- [ ] Scenario-based assessment materials are ready.
+
+## 9. ELECTRICITY AND POWER MANAGEMENT
+
+The training venue should provide reliable electricity throughout both training days.
+
+The academy should plan for possible power interruptions.
+
+Recommended arrangements include:
+
+- A suitable backup generator or alternative power source.
+- UPS protection for facilitator equipment and network devices.
+- Fully charged laptops before each session.
+- Adequate extension sockets.
+- Proper cable management.
+- Safe placement of power equipment.
+- Avoidance of overloaded electrical outlets.
+
+All electrical equipment must be used safely and in accordance with venue requirements.
+
+## 10. TECHNICAL SUPPORT AND EQUIPMENT MANAGEMENT
+
+A designated technical support person should assist with equipment preparation and troubleshooting.
+
+Responsibilities include:
+
+1. Setting up computers and the projector.
+2. Testing internet connectivity.
+3. Checking application availability.
+4. Preparing demonstration files.
+5. Assisting participants with basic technical difficulties.
+6. Monitoring equipment during training.
+7. Managing approved backup materials.
+8. Reporting equipment faults.
+9. Ensuring that equipment is safely shut down after training.
+
+Participants should not be given administrative access to training computers unless specifically required and authorised.
+
+## 11. CONTINGENCY ARRANGEMENTS
+
+The academy should prepare alternatives for foreseeable technical disruptions.
+
+| Potential Problem | Contingency Arrangement |
+|---|---|
+| Internet failure | Use locally stored sample files and offline exercises. |
+| Power interruption | Use backup power or adjust the practical sequence. |
+| Projector failure | Use a secondary display or facilitator-led demonstrations. |
+| Participant computer failure | Provide a spare device or arrange supervised sharing. |
+| Cloud platform unavailable | Use prepared local document and spreadsheet files. |
+| Application incompatibility | Use an approved equivalent application. |
+| Insufficient computers | Organise structured pairs while ensuring individual participation where possible. |
+| Printer unavailable | Distribute digital learning materials. |
+| Mobile network congestion | Use prepared offline demonstration materials. |
+
+Contingency arrangements should preserve the programme's learning objectives and assessment requirements.
+
+## 12. EQUIPMENT INVENTORY AND ACCOUNTABILITY
+
+The academy should maintain an equipment inventory before and after each training delivery.
+
+### 12.1 Pre-Training Inventory
+
+| No. | Equipment | Required Quantity | Available Quantity | Condition | Remarks |
+|---:|---|---:|---:|---|---|
+| 1 | Participant computers | 1 per participant | | | |
+| 2 | Facilitator laptop | 1 | | | |
+| 3 | Projector / display | 1 | | | |
+| 4 | Wireless router | 1 or more | | | |
+| 5 | Internet connection | 1 | | | |
+| 6 | Extension sockets | As required | | | |
+| 7 | UPS | As required | | | |
+| 8 | Whiteboard / flip chart | 1 | | | |
+| 9 | Markers | As required | | | |
+| 10 | Backup storage device | 1–2 | | | |
+| 11 | Printed learning materials | 1 set per participant | | | |
+| 12 | Assessment materials | 1 set per participant | | | |
+
+### 12.2 Post-Training Inventory
+
+After the programme:
+
+- Confirm that all equipment has been accounted for.
+- Check for damaged or missing equipment.
+- Safely shut down computers and network equipment.
+- Secure training files and assessment records.
+- Remove temporary participant information where appropriate.
+- Ensure that no participant credentials remain stored on shared devices.
+- Report equipment faults or incidents.
+
+## 13. DATA PROTECTION AND EQUIPMENT SECURITY
+
+The academy must apply responsible information-handling practices during equipment preparation and training.
+
+The following controls should be observed:
+
+1. Do not store participant passwords or authentication codes.
+2. Do not leave confidential files on shared computers.
+3. Use fictional data for practical activities.
+4. Avoid unnecessary collection of participant personal information.
+5. Restrict access to assessment records.
+6. Use approved storage locations for programme documentation.
+7. Remove temporary files containing participant information when no longer required.
+8. Secure facilitator computers and storage devices.
+9. Log out of cloud accounts after demonstrations.
+10. Do not leave shared devices signed in to personal accounts.
+
+## 14. MINIMUM DELIVERY READINESS STANDARD
+
+Before the programme begins, the training coordinator must confirm that the following conditions have been met:
+
+- [ ] Venue is suitable and accessible.
+- [ ] Participant computers are available and operational.
+- [ ] Facilitator computer is operational.
+- [ ] Projector or display is working.
+- [ ] Electricity and backup arrangements are available.
+- [ ] Internet connectivity has been tested.
+- [ ] Required applications are accessible.
+- [ ] Demonstration materials are prepared.
+- [ ] Participant learning materials are ready.
+- [ ] Assessment materials are ready.
+- [ ] Safety and privacy requirements have been reviewed.
+- [ ] Technical support arrangements are confirmed.
+
+The programme should not commence with unresolved equipment or safety issues that would materially prevent participants from completing the required practical activities.
+
+## 15. FINAL IMPLEMENTATION NOTE
+
+These equipment requirements establish the minimum operational standard for delivering the ACH-TRN-001 programme.
+
+The training coordinator may adapt the equipment arrangements according to participant numbers, venue capacity and available resources, provided that the changes do not compromise participant safety, learning outcomes, practical participation or assessment integrity.
+
+---
+
+**Document Prepared By:** ALGURAWY CYBERHUB ACADEMY  
+**Parent Organisation:** ALGURAWY CYBERHUB SOLUTIONS LTD  
+**Programme:** ACH-TRN-001 – Cybersecurity Awareness, Digital Literacy and Workplace Productivity  
+**Document Code:** ACH-TRN-001-DOC-006  
+**Version:** 2.0
+
+**LEARN DIGITAL SKILLS. WORK PRODUCTIVELY. COLLABORATE EFFECTIVELY. STAY CYBER SECURE.**
