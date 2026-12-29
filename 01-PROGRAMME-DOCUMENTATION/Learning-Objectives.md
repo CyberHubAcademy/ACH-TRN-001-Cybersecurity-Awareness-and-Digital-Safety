@@ -1,327 +1,467 @@
 
-# LEARNING OBJECTIVES AND COMPETENCY FRAMEWORK
+# ALGURAWY CYBERHUB ACADEMY
 
-## ALGURAWY CYBERHUB ACADEMY
+# PROGRAMME LEARNING OBJECTIVES AND COMPETENCY FRAMEWORK
 
-**Programme Code:** ACH-TRN-001  
-**Programme Title:** Cybersecurity Awareness and Digital Safety  
-**Duration:** 2 Working Days  
-**Delivery Mode:** 100% Physical, Face-to-Face  
-**Programme Level:** Beginner  
-**Target Audience:** Participants with zero or limited IT and cybersecurity background  
-**Version:** 1.0
+## Cybersecurity Awareness, Digital Literacy and Workplace Productivity
+
+| Document Information | Details |
+|---|---|
+| Programme Code | ACH-TRN-001 |
+| Document Code | ACH-TRN-001-DOC-003 |
+| Version | 2.0 |
+| Programme Duration | 2 Working Days |
+| Programme Level | Beginner / Foundation |
+| Training Provider | ALGURAWY CYBERHUB ACADEMY |
+| Parent Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
+| Delivery Method | Physical, Demonstration-Based and Practical |
+| Target Participants | Non-technical and beginner-level participants |
 
 ---
 
-## 1. PURPOSE OF THIS DOCUMENT
+# 1. INTRODUCTION
 
-This document defines the learning objectives and expected competencies for the Cybersecurity Awareness and Digital Safety programme.
+This document defines the learning objectives, measurable learning outcomes and competency expectations for the ALGURAWY CYBERHUB ACADEMY Cybersecurity Awareness, Digital Literacy and Workplace Productivity programme.
 
-It provides a standard for facilitators to determine what participants should know, understand, and demonstrate after completing the training.
+The programme is designed to develop essential digital competencies and foundational cybersecurity awareness among participants who may have limited or no previous technical experience.
 
-The objectives are designed around practical cybersecurity activities that participants can apply in their personal lives and workplaces.
+Learning outcomes are organised into two progressive stages:
 
-## 2. GENERAL LEARNING AIM
+- **Day 1:** Digital Literacy, Productivity and Cloud Collaboration.
+- **Day 2:** Cybersecurity Awareness and Digital Safety.
 
-To develop the ability of participants to recognise everyday cybersecurity risks, protect digital accounts and devices, safeguard personal and organisational information, and respond appropriately to suspected cybersecurity incidents.
+The programme emphasises practical demonstration and the application of digital skills in familiar workplace situations.
 
-## 3. SPECIFIC LEARNING OBJECTIVES
+Participants are expected to demonstrate their learning through individual tasks, guided laboratory exercises, group activities and integrated practical challenges.
+
+# 2. OVERALL PROGRAMME AIM
+
+To equip participants with the foundational digital literacy, workplace productivity, cloud collaboration and cybersecurity awareness competencies required to use digital technologies effectively, responsibly and securely in personal and professional environments.
+
+# 3. GENERAL LEARNING OBJECTIVES
 
 By the end of the programme, participants should be able to:
 
-### Objective 1: Understand Basic Cybersecurity Concepts
+1. Operate basic computer and smartphone environments for everyday digital activities.
+2. Organise digital files and folders using appropriate file management practices.
+3. Use cloud storage and collaboration tools to manage and share documents.
+4. Create professional documents using word-processing applications.
+5. Organise workplace information and perform basic calculations using spreadsheets.
+6. Develop and deliver simple professional presentations.
+7. Design digital forms and collect information using online platforms.
+8. Explain foundational cybersecurity concepts and recognise common digital threats.
+9. Apply responsible password and account protection practices.
+10. Identify phishing attempts, fraudulent messages and suspicious online activities.
+11. Apply basic security and privacy settings on computers and smartphones.
+12. Demonstrate safe internet browsing and responsible information-sharing practices.
+13. Identify potential cybersecurity incidents and follow appropriate reporting procedures.
 
-Participants should be able to:
+# 4. DAY 1 LEARNING OBJECTIVES
 
-- Define cybersecurity in simple terms.
-- Explain why cybersecurity matters in everyday life.
-- Identify common digital assets.
-- Distinguish personal information from organisational information.
-- Describe basic cybersecurity responsibilities.
+# DIGITAL LITERACY, PRODUCTIVITY AND CLOUD COLLABORATION
 
-**Practical Evidence:**
-Participants correctly identify at least five digital assets and explain why they require protection.
+## LO-01: Digital Workspace and File Management
 
-### Objective 2: Recognise Common Cybersecurity Threats
+**Related Module:** M01  
+**Related Laboratory:** LAB-001
 
-Participants should be able to:
+By the end of this module, participants should be able to:
 
-- Identify common cyber threats.
-- Recognise phishing and social engineering attempts.
-- Explain the risks of malware and malicious applications.
-- Identify suspicious online activities.
-- Describe the possible consequences of compromised accounts.
+1. Identify the basic components of a computer and smartphone.
+2. Distinguish between hardware, software and operating systems.
+3. Identify common digital file formats.
+4. Create and organise folders.
+5. Copy, move, rename and locate files.
+6. Apply a logical folder naming and organisation structure.
 
-**Practical Evidence:**
-Participants correctly classify common cybersecurity threat scenarios.
+**Observable Competency:** The participant independently creates a structured digital workspace and organises sample workplace documents.
 
-### Objective 3: Identify Phishing and Online Scams
+**Assessment Evidence:**
+- Created folder structure.
+- Appropriately named files.
+- Correctly organised sample documents.
 
-Participants should be able to:
+## LO-02: Cloud Storage and Collaboration
 
-- Recognise suspicious email messages.
-- Identify common SMS and WhatsApp scams.
-- Examine suspicious links and website addresses.
-- Identify impersonation and fraudulent online offers.
-- Explain safe actions when suspicious messages are received.
+**Related Module:** M02  
+**Related Laboratory:** LAB-002
 
-**Practical Evidence:**
-Participants identify warning signs in simulated phishing messages and recommend appropriate responses.
+By the end of this module, participants should be able to:
 
-### Objective 4: Apply Strong Password Practices
+1. Explain cloud computing and its practical workplace applications.
+2. Access a cloud storage platform.
+3. Upload and download digital documents.
+4. Create and organise cloud folders.
+5. Share documents using appropriate access permissions.
+6. Distinguish between viewer, commenter and editor permissions.
+7. Participate in collaborative document editing.
 
-Participants should be able to:
+**Observable Competency:** The participant creates a cloud folder, uploads a document and shares it using an appropriate permission level.
 
-- Explain the importance of password security.
-- Distinguish weak passwords from strong passwords.
-- Create strong and memorable passphrases.
-- Explain why password reuse is dangerous.
-- Describe the purpose of password managers.
+**Assessment Evidence:**
+- Created cloud folder.
+- Uploaded sample document.
+- Configured sharing permissions.
+- Demonstrated collaborative editing.
 
-**Practical Evidence:**
-Participants evaluate sample passwords and create appropriate demonstration passphrases without disclosing personal passwords.
+## LO-03: Professional Document Creation
 
-### Objective 5: Understand Multi-Factor Authentication
+**Related Module:** M03  
+**Related Laboratory:** LAB-003
 
-Participants should be able to:
+By the end of this module, participants should be able to:
 
-- Explain authentication.
-- Describe multi-factor authentication.
-- Identify common authentication methods.
-- Explain why MFA improves account security.
-- Recognise suspicious authentication requests.
-- Explain why OTPs and verification codes must remain private.
+1. Open and navigate a word-processing application.
+2. Create and save a new document.
+3. Format headings, paragraphs and text.
+4. Apply appropriate page layout and alignment.
+5. Insert and format tables.
+6. Apply basic document presentation standards.
+7. Export a document into PDF format.
+8. Share a document for review.
 
-**Practical Evidence:**
-Participants demonstrate understanding of MFA using approved demonstration accounts or instructor-provided examples.
+**Observable Competency:** The participant prepares a professionally formatted workplace letter, memorandum or short report.
 
-### Objective 6: Practise Safe Email and Messaging
+**Assessment Evidence:**
+- Completed document.
+- Appropriate formatting and layout.
+- Saved or exported PDF copy.
 
-Participants should be able to:
+## LO-04: Spreadsheet and Basic Data Analysis
 
-- Inspect sender information.
-- Identify suspicious email content.
-- Recognise potentially unsafe attachments.
-- Identify suspicious links.
-- Apply appropriate email and messaging safety practices.
-- Explain how to report suspicious communications.
+**Related Module:** M04  
+**Related Laboratory:** LAB-004
 
-**Practical Evidence:**
-Participants inspect simulated communications and identify appropriate safety actions.
+By the end of this module, participants should be able to:
 
-### Objective 7: Apply Basic Device Security
+1. Identify spreadsheet rows, columns and cells.
+2. Enter and edit structured data.
+3. Format spreadsheet tables.
+4. Apply basic formulas and functions.
+5. Use SUM, AVERAGE and COUNT or COUNTA.
+6. Sort and filter records.
+7. Create a simple chart.
+8. Prepare a basic spreadsheet summary.
 
-Participants should be able to:
+**Observable Competency:** The participant develops a structured attendance or registration spreadsheet and performs basic calculations.
 
-- Identify basic smartphone security settings.
-- Explain the importance of screen locks.
-- Identify operating system updates.
-- Inspect application permissions.
-- Recognise unsafe application installation practices.
-- Identify basic Windows security features.
+**Assessment Evidence:**
+- Completed spreadsheet.
+- Correctly applied formulas.
+- Organised and formatted records.
+- Generated chart or summary.
 
-**Practical Evidence:**
-Participants complete a basic security inspection checklist on an approved smartphone or computer.
+## LO-05: Professional Presentation Development
 
-### Objective 8: Practise Safe Internet Browsing
+**Related Module:** M05  
+**Related Laboratory:** LAB-005
 
-Participants should be able to:
+By the end of this module, participants should be able to:
 
-- Identify HTTPS website addresses.
-- Recognise suspicious website characteristics.
-- Explain the limitations of HTTPS as a trust indicator.
-- Identify unsafe downloads.
-- Recognise browser security warnings.
-- Apply safer online browsing practices.
+1. Open a presentation application.
+2. Create and organise presentation slides.
+3. Apply appropriate slide layouts.
+4. Insert text and relevant images.
+5. Maintain consistent presentation formatting.
+6. Organise information in a logical sequence.
+7. Deliver a short presentation.
 
-**Practical Evidence:**
-Participants examine sample website addresses and make appropriate safety decisions.
+**Observable Competency:** The participant creates and presents a short professional slide presentation.
 
-### Objective 9: Understand Network and Public Wi-Fi Safety
+**Assessment Evidence:**
+- Completed presentation.
+- Appropriate slide organisation.
+- Clear and understandable content.
+- Short oral presentation.
 
-Participants should be able to:
+## LO-06: Digital Forms and Data Collection
 
-- Explain what public Wi-Fi is.
-- Identify risks associated with unsecured wireless networks.
-- Recognise suspicious Wi-Fi hotspots.
-- Explain safer network connection practices.
-- Identify situations where sensitive online activities should be avoided.
+**Related Module:** M06  
+**Related Laboratory:** LAB-006
 
-**Practical Evidence:**
-Participants assess simulated public Wi-Fi scenarios and recommend safer alternatives.
+By the end of this module, participants should be able to:
 
-### Objective 10: Protect Personal and Organisational Information
+1. Explain the purpose of digital forms.
+2. Create an online form.
+3. Add questions and configure response types.
+4. Set required fields.
+5. Preview and share a form.
+6. Submit sample responses.
+7. Review submitted responses.
+8. Recognise privacy considerations when collecting personal information.
 
-Participants should be able to:
+**Observable Competency:** The participant creates a functional registration or feedback form and reviews synthetic responses.
 
-- Identify personal information.
-- Recognise sensitive information.
-- Classify sample organisational information.
-- Explain safe document-sharing practices.
-- Identify inappropriate information disclosure.
-- Apply basic privacy protection practices.
+**Assessment Evidence:**
+- Completed online form.
+- Correctly configured questions.
+- Sample submitted responses.
+- Response summary.
 
-**Practical Evidence:**
-Participants correctly classify sample information and select appropriate sharing methods.
+# 5. DAY 2 LEARNING OBJECTIVES
 
-### Objective 11: Recognise and Report Cybersecurity Incidents
+# CYBERSECURITY AWARENESS AND DIGITAL SAFETY
 
-Participants should be able to:
+## LO-07: Introduction to Cybersecurity and Digital Threats
 
-- Explain what constitutes a cybersecurity incident.
-- Recognise common indicators of account compromise.
-- Identify suspicious device or account behaviour.
-- Describe appropriate immediate actions.
-- Complete a basic incident report.
-- Explain the importance of reporting and escalation.
+**Related Module:** M07  
+**Related Laboratory:** LAB-007
 
-**Practical Evidence:**
-Participants complete a simulated incident report and identify the appropriate reporting channel.
+By the end of this module, participants should be able to:
 
-### Objective 12: Demonstrate Integrated Cybersecurity Awareness
+1. Explain cybersecurity using simple examples.
+2. Identify personal and organisational digital assets.
+3. Distinguish between common cybersecurity threats and vulnerabilities.
+4. Recognise malware, phishing and social engineering.
+5. Identify possible consequences of compromised accounts or exposed information.
+6. Recommend basic protective measures.
 
-Participants should be able to:
+**Observable Competency:** The participant identifies digital assets, classifies common threats and recommends appropriate protective actions.
 
-- Analyse a simulated cybersecurity scenario.
-- Identify relevant security risks.
-- Recommend suitable protective measures.
-- Demonstrate safe digital decision-making.
-- Explain how to report a suspected incident.
+**Assessment Evidence:**
+- Completed digital asset identification worksheet.
+- Threat identification exercise.
+- Suggested preventive measures.
 
-**Practical Evidence:**
-Participants successfully complete the final integrated cybersecurity challenge.
+## LO-08: Password Security and Account Protection
 
----
+**Related Module:** M08  
+**Related Laboratory:** LAB-008
 
-## 4. LEARNING OBJECTIVES BY TRAINING DAY
+By the end of this module, participants should be able to:
 
-| Training Day | Learning Focus | Expected Competencies |
+1. Explain the purpose of authentication.
+2. Identify common weak password practices.
+3. Create strong passwords or passphrases.
+4. Explain the benefits of password managers.
+5. Explain multi-factor authentication.
+6. Identify suspicious requests for passwords and verification codes.
+7. Apply responsible account recovery and protection practices.
+
+**Observable Competency:** The participant evaluates fictional password examples, creates a strong sample passphrase and explains how MFA strengthens account security.
+
+**Assessment Evidence:**
+- Completed password evaluation exercise.
+- Strong passphrase example.
+- Account security checklist.
+- MFA knowledge exercise.
+
+## LO-09: Phishing and Online Scam Detection
+
+**Related Module:** M09  
+**Related Laboratory:** LAB-009
+
+By the end of this module, participants should be able to:
+
+1. Explain phishing and social engineering.
+2. Identify common phishing indicators.
+3. Recognise suspicious emails and SMS messages.
+4. Identify fraudulent WhatsApp and messaging requests.
+5. Recognise suspicious links and website addresses.
+6. Identify common manipulation techniques such as urgency, fear and financial incentives.
+7. Explain how to verify suspicious requests independently.
+8. Recommend appropriate reporting and protective actions.
+
+**Observable Competency:** The participant examines simulated messages, identifies suspicious indicators and selects a safe response.
+
+**Assessment Evidence:**
+- Completed phishing identification worksheet.
+- Identified warning signs.
+- Recommended verification steps.
+- Safe response and reporting decision.
+
+## LO-10: Smartphone and Computer Security
+
+**Related Module:** M10  
+**Related Laboratory:** LAB-010
+
+By the end of this module, participants should be able to:
+
+1. Explain basic device security principles.
+2. Identify the importance of screen locks.
+3. Recognise the need for operating system and application updates.
+4. Inspect basic device security settings.
+5. Review application permissions.
+6. Identify risks associated with untrusted applications.
+7. Explain basic device backup and recovery considerations.
+8. Recommend appropriate device protection measures.
+
+**Observable Competency:** The participant inspects a computer or smartphone and identifies appropriate basic security improvements.
+
+**Assessment Evidence:**
+- Device inspection checklist.
+- Application permission review.
+- Identified security improvements.
+
+## LO-11: Safe Internet Browsing and Data Protection
+
+**Related Module:** M11  
+**Related Laboratory:** LAB-011
+
+By the end of this module, participants should be able to:
+
+1. Identify basic components of a website address.
+2. Recognise suspicious website characteristics.
+3. Explain the purpose and limitations of HTTPS.
+4. Identify unsafe downloading practices.
+5. Recognise basic public Wi-Fi risks.
+6. Distinguish between personal, public and sensitive organisational information.
+7. Apply appropriate document-sharing permissions.
+8. Recommend responsible information-sharing practices.
+
+**Observable Competency:** The participant evaluates sample website addresses, classifies fictional information and recommends safe sharing permissions.
+
+**Assessment Evidence:**
+- Website identification exercise.
+- Information classification worksheet.
+- Document-sharing checklist.
+
+## LO-12: Cyber Incident Reporting and Response
+
+**Related Module:** M12  
+**Related Laboratory:** LAB-012
+
+By the end of this module, participants should be able to:
+
+1. Explain what constitutes a cybersecurity incident.
+2. Identify common indicators of suspicious digital activity.
+3. Recognise possible account compromise and device loss situations.
+4. Identify appropriate immediate protective actions.
+5. Record relevant incident observations.
+6. Preserve available information without unnecessary alteration.
+7. Report incidents through appropriate organisational channels.
+8. Recommend basic preventive improvements.
+
+**Observable Competency:** The participant responds to a simulated cybersecurity scenario and prepares a basic incident report.
+
+**Assessment Evidence:**
+- Completed incident response exercise.
+- Incident report.
+- Escalation recommendation.
+- Preventive action suggestions.
+
+# 6. PROGRAMME COMPETENCY FRAMEWORK
+
+The programme evaluates participant development across six competency domains.
+
+| Competency Domain | Related Learning Outcomes | Expected Capability |
 |---|---|---|
-| Day 1 | Cybersecurity fundamentals and account protection | Threat identification, phishing detection, password security, MFA, email safety |
-| Day 2 | Device security, privacy and incident response | Device protection, safe browsing, network safety, data protection, incident reporting |
+| Digital Foundations | LO-01 | Organise and manage digital workspaces |
+| Digital Productivity | LO-03, LO-04, LO-05 | Create documents, spreadsheets and presentations |
+| Digital Collaboration | LO-02, LO-06 | Use cloud services and digital forms |
+| Cybersecurity Awareness | LO-07, LO-09 | Recognise threats and suspicious activities |
+| Digital Protection | LO-08, LO-10, LO-11 | Protect accounts, devices and information |
+| Incident Awareness | LO-12 | Identify and report suspicious incidents |
 
-## 5. COMPETENCY FRAMEWORK
+# 7. LEARNING OUTCOME ASSESSMENT MATRIX
 
-The programme uses five competency levels.
+The following matrix connects learning outcomes to practical evidence and assessment methods.
 
-| Level | Competency Description |
-|---|---|
-| Level 1: Awareness | Recognises basic cybersecurity concepts and risks. |
-| Level 2: Identification | Identifies common cyber threats and unsafe digital activities. |
-| Level 3: Application | Applies basic digital safety practices under guidance. |
-| Level 4: Demonstration | Independently demonstrates appropriate cybersecurity practices in controlled exercises. |
-| Level 5: Response | Selects appropriate actions and reporting procedures in simulated cybersecurity incidents. |
-
-Participants are expected to demonstrate at least Level 3 competency across the core learning areas, with stronger performance encouraged.
-
-## 6. COMPETENCY INDICATORS AND ASSESSMENT EVIDENCE
-
-| Competency Area | Performance Indicator | Assessment Evidence |
+| Learning Outcome | Practical Evidence | Assessment Method |
 |---|---|---|
-| Cybersecurity awareness | Identifies digital assets and risks | LAB-001 and LAB-002 |
-| Threat identification | Recognises common cyber threats | LAB-003 |
-| Phishing detection | Identifies suspicious messages and links | LAB-004 to LAB-006 |
-| Password protection | Creates strong demonstration passphrases | LAB-007 and LAB-008 |
-| Password management | Explains safe password management | LAB-009 |
-| Authentication security | Understands MFA and authentication scams | LAB-010 and LAB-011 |
-| Email safety | Identifies unsafe email activities | LAB-012 and LAB-013 |
-| Device security | Inspects basic device security settings | LAB-014 to LAB-016 |
-| Internet safety | Identifies secure browsing practices | LAB-017 and LAB-018 |
-| Network safety | Recognises public Wi-Fi risks | LAB-019 and LAB-020 |
-| Data protection | Classifies and protects information | LAB-021 to LAB-023 |
-| Incident response | Documents and reports simulated incidents | LAB-024 to LAB-026 |
+| LO-01 | Organised digital workspace | Direct observation |
+| LO-02 | Shared cloud folder | Practical demonstration |
+| LO-03 | Professional document | Document assessment |
+| LO-04 | Spreadsheet with calculations | Practical assessment |
+| LO-05 | Professional presentation | Presentation assessment |
+| LO-06 | Functional digital form | Practical demonstration |
+| LO-07 | Threat identification worksheet | Scenario-based assessment |
+| LO-08 | Password and account checklist | Practical assessment |
+| LO-09 | Phishing identification worksheet | Scenario-based assessment |
+| LO-10 | Device security checklist | Direct observation |
+| LO-11 | Safe browsing and data-sharing checklist | Practical assessment |
+| LO-12 | Incident report | Scenario-based assessment |
 
-## 7. MEASURABLE PERFORMANCE STANDARDS
+# 8. LEARNING AND ASSESSMENT STANDARDS
 
-The following standards should guide practical assessment:
+The following principles guide the evaluation of participant performance:
 
-1. Correctly identify at least four out of five common cybersecurity risk scenarios.
-2. Identify at least four warning signs in a collection of simulated phishing examples.
-3. Create an acceptable strong demonstration passphrase using recommended practices.
-4. Explain at least two benefits of multi-factor authentication.
-5. Identify at least three basic security settings on a supported digital device.
-6. Identify at least three warning signs associated with suspicious websites or downloads.
-7. Correctly classify sample personal, sensitive, and organisational information.
-8. Identify at least three appropriate actions following a suspected cybersecurity incident.
-9. Complete a basic incident report using the supplied template.
-10. Demonstrate safe decision-making during the integrated practical challenge.
+### 8.1 Knowledge
 
-Facilitators should use the practical assessment rubric to determine whether each participant has achieved the required standard.
+Participants should demonstrate an accurate understanding of the basic concepts introduced during training.
 
-## 8. BLOOM'S TAXONOMY ALIGNMENT
+### 8.2 Practical Application
 
-The programme uses an introductory progression of learning activities.
+Participants should demonstrate the ability to perform relevant tasks using the recommended digital tools or equivalent applications.
 
-| Cognitive Level | Expected Learning Activity |
+### 8.3 Problem Identification
+
+Participants should recognise common workplace digital problems and cybersecurity risks.
+
+### 8.4 Responsible Behaviour
+
+Participants should demonstrate awareness of privacy, confidentiality, safe account handling and responsible technology use.
+
+### 8.5 Communication
+
+Participants should communicate their observations and report suspicious activities clearly.
+
+# 9. ASSESSMENT PERFORMANCE LEVELS
+
+The following performance levels may be used by facilitators when evaluating practical tasks.
+
+| Level | Performance Description |
 |---|---|
-| Remember | Recall basic cybersecurity terms and safety rules. |
-| Understand | Explain common cyber threats and protection practices. |
-| Apply | Perform basic security activities using guided instructions. |
-| Analyse | Examine simulated messages, websites and incident scenarios. |
-| Evaluate | Select appropriate responses to identified cybersecurity risks. |
-| Create | Prepare a simple incident report and personal digital safety checklist. |
+| Level 4 – Competent | Performs the task independently and accurately, following appropriate procedures. |
+| Level 3 – Developing Competence | Performs the task with minor guidance and demonstrates satisfactory understanding. |
+| Level 2 – Requires Support | Completes parts of the task but requires significant assistance. |
+| Level 1 – Not Yet Demonstrated | Cannot yet demonstrate the required competency. |
 
-The emphasis is on understanding, application, analysis and practical decision-making rather than memorising technical terminology.
+Facilitators should use the same assessment criteria for participants completing equivalent practical tasks.
 
-## 9. FACILITATOR IMPLEMENTATION GUIDELINES
+# 10. PROGRAMME ASSESSMENT WEIGHTING
 
-Facilitators should:
+| Assessment Component | Weight |
+|---|---:|
+| Digital Productivity Practical Exercises | 30% |
+| Cybersecurity Practical Exercises | 30% |
+| Integrated Individual Practical Assessment | 20% |
+| Group Scenario-Based Challenge | 10% |
+| Participation and Practical Documentation | 10% |
+| **Total** | **100%** |
 
-- Begin with simple explanations and everyday examples.
-- Avoid assuming that participants understand technical terminology.
-- Demonstrate each practical task before asking participants to perform it.
-- Provide printed instructions where necessary.
-- Allow participants to work at different learning speeds.
-- Use simulated examples rather than real malicious content.
-- Encourage questions and discussion.
-- Observe participant performance during practical exercises.
-- Provide constructive feedback.
-- Document practical assessment outcomes.
+The diagnostic pre-training assessment and post-training knowledge assessment are separate from the weighted competency score.
 
-Where participants do not have personal laptops or smartphones, the academy should provide shared training devices or arrange paired activities.
+# 11. EXPECTED LEARNING ACHIEVEMENTS
 
-## 10. PARTICIPANT ACHIEVEMENT
+At the successful completion of the programme, participants should be able to demonstrate foundational digital competence through practical workplace activities.
 
-A participant is considered to have achieved the programme learning outcomes when they:
+Participants should be capable of preparing basic digital documents, organising spreadsheet information, creating presentations, using cloud collaboration services and developing online forms.
 
-1. Complete the required training activities.
-2. Participate in the practical laboratory exercises.
-3. Demonstrate the required basic cybersecurity competencies.
-4. Complete the individual practical assessment.
-5. Participate in the final integrated challenge.
-6. Meet the minimum overall assessment requirement.
+They should also demonstrate awareness of common cybersecurity threats, responsible password practices, safe browsing, device protection and appropriate incident reporting.
 
-The recommended minimum overall assessment score for successful completion is 60%.
+The programme establishes foundational competence and does not replace advanced ICT, cybersecurity or professional certification programmes.
 
-## 11. ETHICAL AND RESPONSIBLE LEARNING
+# 12. ETHICAL AND PROFESSIONAL LEARNING REQUIREMENTS
 
-All learning activities must respect privacy, confidentiality, applicable laws and organisational policies.
+All learning activities must respect the privacy, safety and rights of participants and third parties.
 
-Participants must not be required to:
+The following requirements apply:
 
-- Disclose actual passwords or OTPs.
-- Provide access to personal accounts.
-- Access another person's device without permission.
-- Test websites or networks without written authorisation.
-- Download or execute malicious software.
-- Share confidential organisational information.
+1. Use synthetic information in practical exercises.
+2. Do not collect passwords, PINs or one-time verification codes.
+3. Do not expose participants' private communications without consent.
+4. Use authorised training environments.
+5. Do not access third-party systems without permission.
+6. Do not encourage participants to interact with live scammers.
+7. Do not use real confidential organisational information without appropriate authorisation.
+8. Protect practical assessment evidence.
+9. Respect software licensing and intellectual property.
+10. Follow applicable data protection and organisational security requirements.
 
-All scenarios, demonstration accounts and practical datasets should use synthetic or otherwise authorised training materials.
+# 13. DOCUMENT CONTROL
 
-## 12. DOCUMENT CONTROL
-
-| Field | Description |
+| Field | Details |
 |---|---|
-| Document Title | Learning Objectives and Competency Framework |
+| Document Title | Programme Learning Objectives and Competency Framework |
+| Document Code | ACH-TRN-001-DOC-003 |
+| Version | 2.0 |
+| Status | Revised |
 | Programme Code | ACH-TRN-001 |
-| Programme Title | Cybersecurity Awareness and Digital Safety |
-| Document Owner | ALGURAWY CYBERHUB ACADEMY |
+| Owner | ALGURAWY CYBERHUB ACADEMY |
 | Parent Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
-| Version | 1.0 |
-| Status | Programme Development |
-| Review Cycle | Annually or when curriculum changes are required |
+| Review Cycle | Annual or when significant programme changes occur |
 
----
+**Programme Philosophy:**
 
-**ALGURAWY CYBERHUB ACADEMY**  
-*Learn · Build · Secure*
+LEARN DIGITAL SKILLS. WORK PRODUCTIVELY. COLLABORATE EFFECTIVELY. STAY CYBER SECURE.
