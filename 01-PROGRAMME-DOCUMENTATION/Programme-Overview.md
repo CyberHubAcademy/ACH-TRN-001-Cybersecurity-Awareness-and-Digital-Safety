@@ -1,11 +1,438 @@
 
 # ALGURAWY CYBERHUB ACADEMY
 
-# PROGRAMME OVERVIEW
+## PROGRAMME OVERVIEW
 
-## ACH-TRN-001: CYBERSECURITY AWARENESS AND DIGITAL SAFETY
+### Cybersecurity Awareness, Digital Literacy and Workplace Productivity
 
-**Programme Theme:** Practical Cybersecurity Skills for Everyday Digital Life and Workplace Protection.
+| Programme Information | Details |
+|---|---|
+| Programme Code | ACH-TRN-001 |
+| Programme Title | Cybersecurity Awareness, Digital Literacy and Workplace Productivity |
+| Training Provider | ALGURAWY CYBERHUB ACADEMY |
+| Parent Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
+| Programme Duration | 2 Working Days |
+| Training Format | Physical, Face-to-Face Training |
+| Programme Level | Beginner / Foundation |
+| Target Participants | Government officials, civil servants, NGO employees, NYSC members, teachers, administrative personnel, corporate employees and members of the public |
+| Recommended Class Size | 20–25 Participants |
+| Practical Orientation | Approximately 80% Practical and 20% Facilitated Instruction |
+| Delivery Language | English |
+| Assessment Method | Practical Exercises, Individual Tasks, Group Activities and Knowledge Assessment |
+| Certificate | Certificate of Participation or Competency-Based Completion, subject to assessment requirements |
+
+---
+
+# 1. PROGRAMME INTRODUCTION
+
+Digital technology has become an essential part of modern workplaces, public administration, education, business operations and everyday communication.
+
+Government institutions, non-governmental organisations, educational institutions and private organisations increasingly depend on digital tools to create documents, manage information, communicate, collaborate and deliver services.
+
+However, the effective use of these technologies requires more than access to computers and smartphones. Individuals must develop the practical digital competencies necessary to use technology productively, manage information responsibly, collaborate through online platforms and protect themselves against common cybersecurity threats.
+
+The ALGURAWY CYBERHUB ACADEMY Cybersecurity Awareness, Digital Literacy and Workplace Productivity programme is a practical, beginner-friendly training programme designed to address these needs.
+
+The programme combines essential digital literacy, workplace productivity tools, cloud collaboration and foundational cybersecurity awareness within an integrated two-day learning experience.
+
+Participants begin by developing practical skills in digital workspace management, cloud storage, document creation, spreadsheet operations, presentations and online data collection. They subsequently learn how to protect their digital accounts, devices, information and online activities against common cybersecurity risks.
+
+The programme uses demonstrations, guided practical laboratories, workplace scenarios, individual exercises and collaborative learning activities to ensure that participants can apply their knowledge beyond the training environment.
+
+No previous IT qualification, programming experience or cybersecurity background is required.
+
+# 2. PROGRAMME RATIONALE
+
+Many employees and members of the public use digital technologies daily without having received structured training in digital productivity, information management or cybersecurity awareness.
+
+Common challenges include:
+
+- Poor organisation of digital files and documents.
+- Limited knowledge of cloud storage and online collaboration.
+- Difficulty preparing professional documents and presentations.
+- Limited spreadsheet and basic data-handling skills.
+- Ineffective use of digital forms for registration and information collection.
+- Weak password practices and poor account protection.
+- Inability to recognise phishing messages and online scams.
+- Unsafe sharing of personal and organisational information.
+- Limited understanding of smartphone and computer security.
+- Uncertainty about what to do when suspicious digital activity occurs.
+
+These challenges can affect workplace efficiency, service delivery, information confidentiality and organisational security.
+
+This programme addresses the challenges through a progressive learning approach that connects digital productivity with responsible and secure technology use.
+
+# 3. PROGRAMME PHILOSOPHY
+
+The programme adopts the principle:
+
+**LEARN DIGITAL SKILLS. WORK PRODUCTIVELY. COLLABORATE EFFECTIVELY. STAY CYBER SECURE.**
+
+Participants should not only understand digital concepts but also demonstrate their ability to use relevant tools and apply appropriate security practices.
+
+The programme is built around five principles:
+
+1. **Accessibility:** Learning activities are designed for participants with little or no technical background.
+2. **Practical Competence:** Participants learn through demonstrations and hands-on activities.
+3. **Workplace Relevance:** Examples reflect everyday tasks in government, NGOs, education and business environments.
+4. **Responsible Technology Use:** Participants learn to respect privacy, confidentiality, intellectual property and organisational policies.
+5. **Security by Awareness:** Cybersecurity principles are integrated into everyday digital activities rather than treated as isolated technical concepts.
+
+# 4. PROGRAMME AIM
+
+The overall aim is to equip participants with essential digital literacy, workplace productivity, cloud collaboration and foundational cybersecurity awareness skills required to use digital technologies effectively, responsibly and securely.
+
+# 5. PROGRAMME OBJECTIVES
+
+At the end of the two-day programme, participants should be able to:
+
+1. Explain essential digital literacy concepts and identify common digital tools used in modern workplaces.
+2. Organise digital files and folders using appropriate file management practices.
+3. Use cloud storage and collaboration platforms to access, organise and share digital documents.
+4. Create and format professional documents using Google Docs or Microsoft Word.
+5. Prepare basic spreadsheets and perform simple calculations using Google Sheets or Microsoft Excel.
+6. Develop professional presentations using Google Slides or Microsoft PowerPoint.
+7. Create online forms using Google Forms and interpret submitted responses.
+8. Explain basic cybersecurity concepts and recognise common digital threats.
+9. Apply appropriate password and account protection practices.
+10. Identify suspicious emails, SMS messages, WhatsApp communications and fraudulent websites.
+11. Apply basic security and privacy settings on computers and smartphones.
+12. Demonstrate safe internet browsing and responsible information-sharing practices.
+13. Identify suspicious cybersecurity incidents and follow appropriate reporting procedures.
+
+# 6. TARGET PARTICIPANTS
+
+The programme is designed for individuals and organisations seeking to improve digital competence and cybersecurity awareness.
+
+Target participants include:
+
+### 6.1 Government Institutions and Public Sector Personnel
+
+- Civil servants.
+- Administrative officers.
+- Records and information management personnel.
+- Local government employees.
+- Public service support staff.
+- Government programme and project officers.
+
+### 6.2 Non-Governmental Organisations and Development Organisations
+
+- NGO employees.
+- Project officers.
+- Monitoring and evaluation personnel.
+- Field officers.
+- Programme coordinators.
+- Community development workers.
+- Beneficiary information management personnel.
+
+### 6.3 Educational Institutions
+
+- Teachers and lecturers.
+- School administrators.
+- Academic support personnel.
+- Students and trainees.
+- Educational programme coordinators.
+
+### 6.4 Youth and General Participants
+
+- NYSC corps members.
+- Graduates and job seekers.
+- Entrepreneurs.
+- Small business employees.
+- Community members.
+- Individuals seeking essential digital skills.
+
+# 7. ENTRY REQUIREMENTS
+
+The programme is designed for beginners.
+
+Participants are expected to have:
+
+- Basic familiarity with a computer or smartphone, although complete beginners can be accommodated.
+- Willingness to participate in practical activities.
+- Basic reading and communication ability.
+- Access to a laptop or computer where available.
+
+No previous cybersecurity, programming, networking or advanced computer knowledge is required.
+
+Participants who do not own personal computers should be accommodated through shared training equipment or devices provided by the academy, subject to availability.
+
+# 8. PROGRAMME STRUCTURE
+
+The programme consists of two integrated training days.
+
+## DAY 1: DIGITAL LITERACY, PRODUCTIVITY AND CLOUD COLLABORATION
+
+**Theme:** Using Digital Tools Effectively in Modern Workplaces.
+
+Day 1 introduces participants to essential digital technologies and practical workplace productivity tools.
+
+Participants develop competencies in file management, cloud storage, online collaboration, professional document preparation, spreadsheet operations, presentations and digital data collection.
+
+### Training Modules
+
+| Module | Topic | Practical Focus |
+|---|---|---|
+| 1 | Digital Literacy Fundamentals | Computer and smartphone use, files, folders, file formats, browsers and digital services |
+| 2 | Cloud Computing and Collaboration | Cloud storage, file uploads, online sharing and collaborative editing |
+| 3 | Professional Document Creation | Google Docs and Microsoft Word |
+| 4 | Spreadsheet and Basic Data Analysis | Google Sheets and Microsoft Excel |
+| 5 | Professional Presentation Development | Google Slides and Microsoft PowerPoint |
+| 6 | Digital Forms and Data Collection | Google Forms, online registration and response analysis |
+
+### Day 1 Expected Practical Outputs
+
+Each participant should complete or contribute to the creation of:
+
+1. An organised digital workspace containing appropriately named folders and files.
+2. A professional workplace document.
+3. A spreadsheet containing structured data and basic calculations.
+4. A presentation containing organised information.
+5. A digital registration or feedback form.
+6. A shared document or folder demonstrating appropriate collaboration permissions.
+
+## DAY 2: CYBERSECURITY AWARENESS AND DIGITAL SAFETY
+
+**Theme:** Protecting Digital Accounts, Devices, Information and Workplace Activities.
+
+Day 2 introduces participants to foundational cybersecurity principles through familiar digital situations.
+
+Participants learn how to recognise common threats, protect their accounts and devices, handle information responsibly and respond appropriately to suspicious activities.
+
+### Training Modules
+
+| Module | Topic | Practical Focus |
+|---|---|---|
+| 1 | Introduction to Cybersecurity | Digital assets, threats, vulnerabilities and everyday security risks |
+| 2 | Password Security and Account Protection | Strong passwords, passphrases, password managers and MFA |
+| 3 | Phishing and Online Scam Detection | Suspicious emails, SMS, WhatsApp messages and fraudulent websites |
+| 4 | Smartphone and Computer Security | Screen locks, updates, security settings and application permissions |
+| 5 | Safe Internet Browsing and Data Protection | Website identification, privacy and secure document sharing |
+| 6 | Cyber Incident Reporting and Response | Recognising incidents, immediate protective actions and reporting |
+
+### Day 2 Expected Practical Outputs
+
+Each participant should demonstrate the ability to:
+
+1. Identify common cybersecurity threats.
+2. Assess fictional password examples and recommend stronger alternatives.
+3. Recognise suspicious messages and fraudulent online requests.
+4. Inspect basic computer and smartphone security settings.
+5. Identify unsafe information-sharing practices.
+6. Complete a basic cybersecurity incident report using a simulated scenario.
+
+# 9. PRACTICAL LABORATORY STRUCTURE
+
+The programme contains twelve structured practical laboratories.
+
+## Day 1: Digital Literacy Laboratories
+
+| Lab Code | Laboratory Title |
+|---|---|
+| LAB-001 | Digital Workspace and File Management |
+| LAB-002 | Cloud Storage and Collaboration |
+| LAB-003 | Professional Document Creation |
+| LAB-004 | Spreadsheet and Basic Data Analysis |
+| LAB-005 | Professional Presentation Development |
+| LAB-006 | Google Forms and Digital Data Collection |
+
+## Day 2: Cybersecurity Awareness Laboratories
+
+| Lab Code | Laboratory Title |
+|---|---|
+| LAB-007 | Understanding Digital Threats |
+| LAB-008 | Password Security and Account Protection |
+| LAB-009 | Phishing and Online Scam Detection |
+| LAB-010 | Smartphone and Computer Security |
+| LAB-011 | Safe Internet Browsing and Data Protection |
+| LAB-012 | Cyber Incident Reporting and Response |
+
+Each laboratory will contain:
+
+- Laboratory identification and description.
+- Realistic workplace scenario.
+- Measurable learning outcomes.
+- Required equipment and software.
+- Facilitator preparation instructions.
+- Instructor-led demonstration.
+- Step-by-step participant exercises.
+- Independent practical task.
+- Expected results and deliverables.
+- Assessment criteria and marking rubric.
+- Safety, privacy and ethical considerations.
+- Reflection and workplace application.
+
+# 10. TRAINING METHODOLOGY
+
+The academy adopts a participant-centred, practical learning approach.
+
+Training activities will include:
+
+### 10.1 Facilitator-Led Instruction
+
+Short, structured explanations will introduce essential concepts before practical activities.
+
+### 10.2 Live Demonstrations
+
+Facilitators will demonstrate relevant digital tools and security practices using controlled training environments.
+
+### 10.3 Guided Practical Laboratories
+
+Participants will complete practical exercises with facilitator support.
+
+### 10.4 Individual Practical Tasks
+
+Participants will demonstrate their ability to perform specific digital productivity and cybersecurity activities.
+
+### 10.5 Group Collaboration
+
+Small groups will complete selected workplace scenarios and collaborative assignments.
+
+### 10.6 Scenario-Based Learning
+
+Realistic situations involving government offices, NGOs, educational institutions and personal digital activities will be used to develop practical problem-solving skills.
+
+### 10.7 Assessment and Feedback
+
+Participants will receive feedback on practical performance, knowledge acquisition and areas requiring further development.
+
+# 11. TRAINING DELIVERY AND RESOURCE REQUIREMENTS
+
+The programme will be delivered through physical, face-to-face instruction.
+
+### Recommended Training Environment
+
+- Computer training laboratory or suitable classroom.
+- Projector and presentation display.
+- Internet connectivity where available.
+- Laptop or desktop computers.
+- Smartphones for selected practical activities.
+- Power supply and extension facilities.
+- Training worksheets and practical exercise materials.
+
+### Recommended Software and Digital Platforms
+
+| Category | Recommended Tools |
+|---|---|
+| Cloud Storage | Google Drive |
+| Word Processing | Google Docs and Microsoft Word |
+| Spreadsheet | Google Sheets and Microsoft Excel |
+| Presentations | Google Slides and Microsoft PowerPoint |
+| Online Forms | Google Forms |
+| Web Browsing | Google Chrome, Microsoft Edge or Firefox |
+| Computer Security | Windows Security and built-in operating system security tools |
+| Smartphone Security | Android or iOS built-in privacy and security settings |
+
+Equivalent tools may be used where platform availability, licensing or internet connectivity requires an alternative.
+
+The programme will not require participants to purchase software subscriptions solely for the purpose of attending the training.
+
+# 12. ASSESSMENT AND EVALUATION
+
+Assessment will focus primarily on practical competence.
+
+The programme uses the following proposed assessment structure:
+
+| Assessment Component | Weight |
+|---|---:|
+| Digital Productivity Practical Exercises | 30% |
+| Cybersecurity Practical Exercises | 30% |
+| Integrated Individual Practical Assessment | 20% |
+| Group Scenario-Based Challenge | 10% |
+| Participation and Practical Documentation | 10% |
+| **Total** | **100%** |
+
+A diagnostic pre-training assessment and post-training knowledge assessment will also be administered to evaluate learning improvement. These are separate from the weighted competency score unless the academy formally adopts otherwise.
+
+### Certificate Classification
+
+Certificates should distinguish between:
+
+**Certificate of Participation:** Awarded to participants who satisfy the academy's attendance requirements.
+
+**Certificate of Successful Completion:** Awarded to participants who satisfy the attendance requirements and achieve the prescribed practical assessment standard.
+
+The academy should establish and publish its minimum attendance and assessment thresholds before each training delivery.
+
+# 13. ETHICAL, PRIVACY AND SECURITY REQUIREMENTS
+
+The programme promotes responsible and ethical use of digital technology.
+
+The following requirements apply throughout training:
+
+1. Participants must not disclose their passwords, PINs or one-time verification codes.
+2. Facilitators must not collect or record participants' private authentication credentials.
+3. Synthetic or fictional datasets must be used for demonstrations involving personal or organisational information.
+4. Participants must not access systems or accounts without appropriate authorisation.
+5. Cybersecurity exercises must be conducted using controlled examples and authorised environments.
+6. Participants must not be encouraged to click live suspicious links or communicate with suspected scammers.
+7. Personal documents and private messages must not be exposed during demonstrations without informed consent.
+8. Participants must respect organisational confidentiality and applicable data protection requirements.
+9. Any screenshots collected for assessment must exclude sensitive personal information.
+10. Facilitators must ensure that practical exercises do not expose participants or third parties to unnecessary security risks.
+
+# 14. REFERENCE FRAMEWORKS AND PROFESSIONAL GUIDANCE
+
+The programme draws on relevant international digital competency and cybersecurity guidance, including:
+
+- UNESCO digital literacy and digital competency resources.
+- European Commission Digital Competence Framework (DigComp).
+- National Institute of Standards and Technology (NIST) Cybersecurity Framework 2.0.
+- Cybersecurity and Infrastructure Security Agency (CISA) awareness resources.
+- ISO/IEC 27001 information security management principles.
+- ISO/IEC 27002 information security controls guidance.
+
+These frameworks inform programme design and instructional content. Participation does not constitute professional certification, formal framework accreditation or certification against any of these standards.
+
+# 15. EXPECTED PROGRAMME OUTCOMES
+
+At the end of the programme, participants should demonstrate improved ability to:
+
+- Use essential digital tools for everyday workplace activities.
+- Organise and manage digital files.
+- Create professional documents and presentations.
+- Use spreadsheets for basic administrative data management.
+- Design simple digital forms and collect information.
+- Collaborate through cloud-based platforms.
+- Recognise common cybersecurity threats.
+- Protect personal and workplace digital accounts.
+- Apply basic security settings to computers and smartphones.
+- Handle information responsibly.
+- Identify suspicious digital communications.
+- Report potential cybersecurity incidents appropriately.
+
+# 16. PROGRAMME VALUE TO PARTICIPATING ORGANISATIONS
+
+The programme can support organisations in strengthening:
+
+- Employee digital competence.
+- Administrative efficiency and workplace productivity.
+- Digital document management.
+- Online collaboration.
+- Digital data collection.
+- Employee cybersecurity awareness.
+- Responsible handling of organisational information.
+- Basic cyber risk awareness.
+- Organisational readiness for digital transformation.
+
+The programme is introductory and should complement, rather than replace, formal organisational cybersecurity policies, technical security controls and specialist cybersecurity training.
+
+# 17. PROGRAMME QUALITY ASSURANCE
+
+ALGURAWY CYBERHUB ACADEMY will maintain programme quality through:
+
+1. Standardised training materials and laboratory instructions.
+2. Facilitator preparation and practical demonstration checks.
+3. Appropriate participant-to-facilitator ratios.
+4. Structured assessment and marking rubrics.
+5. Review of participant feedback.
+6. Evaluation of practical learning outcomes.
+7. Periodic review of digital tools and cybersecurity guidance.
+8. Maintenance of training records and programme revision history.
+
+Recommended staffing is one lead facilitator and one laboratory assistant for approximately 15–20 participants. Larger groups should be supported with additional facilitators or assistants.
+
+# 18. PROGRAMME IDENTITY
 
 **Training Provider:** ALGURAWY CYBERHUB ACADEMY
 
@@ -13,428 +440,24 @@
 
 **Programme Code:** ACH-TRN-001
 
-**Document Version:** 1.0
+**Programme Title:** Cybersecurity Awareness, Digital Literacy and Workplace Productivity
+
+**Programme Duration:** Two Working Days
+
+**Programme Philosophy:**
+
+LEARN DIGITAL SKILLS. WORK PRODUCTIVELY. COLLABORATE EFFECTIVELY. STAY CYBER SECURE.
 
 ---
 
-# 1. INTRODUCTION
+**Document Control**
 
-The increasing adoption of digital technologies has transformed how individuals, businesses, government institutions and non-governmental organisations communicate, manage information and deliver services.
-
-Computers, smartphones, email, social media, online banking, digital records and internet-based platforms have become essential tools in modern society.
-
-Although these technologies provide significant benefits, they also expose users to cybersecurity threats, including phishing, online fraud, identity theft, malware, social engineering and unauthorised access to personal and organisational information.
-
-One of the major challenges in cybersecurity is that many digital security incidents originate from inadequate awareness, unsafe online behaviour and a lack of basic protective practices among technology users.
-
-Cybersecurity is therefore not exclusively the responsibility of IT professionals. Every individual who uses a computer, smartphone, email account or internet service has a responsibility to practise safe digital behaviour.
-
-The ALGURAWY CYBERHUB ACADEMY Cybersecurity Awareness and Digital Safety programme is designed to address this need by introducing participants to essential cybersecurity concepts and practical digital protection techniques.
-
-The programme provides a structured, beginner-friendly learning experience that enables participants to recognise common threats, protect their digital accounts, secure their devices, handle information responsibly and respond appropriately to suspected cybersecurity incidents.
-
-The training is designed for physical classroom delivery and emphasises practical demonstrations, supervised exercises, group activities and individual assessments.
-
-No previous IT or cybersecurity experience is required.
-
----
-
-# 2. PROGRAMME RATIONALE
-
-The programme is based on the recognition that cybersecurity awareness should be developed across all sectors of society.
-
-Government employees routinely access official communication systems and institutional records. NGO personnel may handle confidential beneficiary information, programme documentation and donor records. Corporate employees frequently use digital platforms for communication, transactions and business operations. NYSC members and young graduates increasingly depend on digital platforms for employment, education and professional development.
-
-Despite these differences, all these groups face common digital security challenges.
-
-Examples include:
-
-- Responding to fraudulent emails and messages.
-- Clicking suspicious links.
-- Sharing passwords or verification codes.
-- Using weak or reused passwords.
-- Downloading unverified files.
-- Connecting to unsafe wireless networks.
-- Sharing confidential information through inappropriate channels.
-- Failing to recognise suspicious account activities.
-- Delaying the reporting of cybersecurity incidents.
-
-The programme addresses these challenges through practical instruction that participants can immediately apply in their personal and professional environments.
-
-It also promotes a preventive cybersecurity culture in which individuals understand their responsibilities in protecting digital information and organisational resources.
-
----
-
-# 3. OVERALL PROGRAMME AIM
-
-To equip individuals with foundational knowledge and practical skills required to identify common cybersecurity threats, protect personal and organisational digital information, use computers and mobile devices safely, and respond appropriately to suspected cyber incidents in everyday and workplace environments.
-
----
-
-# 4. PROGRAMME OBJECTIVES
-
-The programme seeks to achieve the following objectives:
-
-1. Introduce participants to fundamental cybersecurity concepts and digital safety principles.
-
-2. Develop participants' ability to recognise common cybersecurity threats and online fraudulent activities.
-
-3. Improve participants' ability to identify phishing emails, fraudulent messages, suspicious links and impersonation attempts.
-
-4. Promote secure password creation and responsible password management practices.
-
-5. Introduce multi-factor authentication and demonstrate its role in protecting digital accounts.
-
-6. Develop practical skills for securing smartphones and computers.
-
-7. Promote safe internet browsing and responsible use of public wireless networks.
-
-8. Improve participants' understanding of personal data protection and responsible information sharing.
-
-9. Develop the ability to recognise possible cybersecurity incidents.
-
-10. Introduce appropriate cybersecurity incident reporting and escalation procedures.
-
-11. Encourage responsible and ethical digital behaviour in personal and organisational environments.
-
----
-
-# 5. TARGET AUDIENCE
-
-The programme is designed for participants with little or no technical background.
-
-It is suitable for the following categories:
-
-## 5.1 Government Institutions and Public Sector Personnel
-
-Government employees and public officials who use computers, smartphones, email and digital platforms in their official responsibilities.
-
-Relevant participant groups include:
-
-- Administrative officers.
-- Records management personnel.
-- Human resource officers.
-- Finance and procurement officers.
-- Registry personnel.
-- Public relations officers.
-- Programme coordinators.
-- General civil servants.
-
-## 5.2 Non-Governmental Organisations
-
-NGO employees and development workers who manage programme information, communicate with beneficiaries and donors, and maintain digital records.
-
-Relevant participant groups include:
-
-- Programme officers.
-- Monitoring and evaluation personnel.
-- Project coordinators.
-- Field officers.
-- Administrative personnel.
-- Finance officers.
-- Community development workers.
-
-## 5.3 National Youth Service Corps Participants
-
-NYSC members who want to develop essential cybersecurity awareness and digital safety skills for their personal, academic and professional activities.
-
-## 5.4 Corporate Organisations
-
-Employees who use organisational computers, internet services, email accounts and business applications.
-
-## 5.5 Educational Institutions
-
-Teachers, lecturers, administrative personnel and non-technical institutional employees.
-
-## 5.6 General Public
-
-Entrepreneurs, small business owners, students, graduates and other individuals who use digital technologies in everyday life.
-
----
-
-# 6. PARTICIPANT ENTRY REQUIREMENTS
-
-The programme is designed as an introductory course.
-
-Participants are not required to possess:
-
-- A computer science qualification.
-- Previous cybersecurity training.
-- Programming knowledge.
-- Networking knowledge.
-- Linux administration skills.
-- Technical IT certifications.
-
-However, the following basic requirements are recommended:
-
-1. Ability to read and understand basic instructions.
-2. Willingness to participate in practical classroom activities.
-3. Basic familiarity with using a smartphone is helpful but not compulsory.
-4. Access to a smartphone or computer during selected exercises, where available.
-
-Participants without personal devices should be accommodated through academy-provided or shared equipment.
-
----
-
-# 7. PROGRAMME DURATION AND DELIVERY MODE
-
-| Item | Specification |
-|---|---|
-| Programme Duration | 2 Working Days |
-| Daily Training Hours | Approximately 6 instructional hours, excluding lunch and breaks |
-| Delivery Mode | Physical classroom training |
-| Training Level | Beginner |
-| Recommended Participants | 20–25 |
-| Instructional Method | Instructor-led and hands-on |
-| Practical Orientation | Approximately 80% |
-| Theoretical Orientation | Approximately 20% |
-| Assessment | Individual and group practical assessment |
-
-All training sessions shall be conducted physically at an agreed training venue.
-
-Virtual and online-only delivery are outside the scope of this programme.
-
-Where participants require additional assistance, facilitators and laboratory assistants shall provide supervised practical support.
-
----
-
-# 8. TRAINING METHODOLOGY
-
-The programme adopts an experiential and learner-centred training methodology.
-
-The facilitator introduces each concept through simple explanations and familiar examples before guiding participants through practical exercises.
-
-The following instructional methods will be employed.
-
-## 8.1 Facilitator Demonstration
-
-The instructor demonstrates cybersecurity practices using computers, smartphones, sample emails and prepared scenarios.
-
-## 8.2 Guided Practical Exercises
-
-Participants follow step-by-step instructions to complete supervised laboratory activities.
-
-## 8.3 Individual Learning Activities
-
-Participants undertake practical tasks independently to demonstrate their understanding.
-
-## 8.4 Group-Based Scenario Analysis
-
-Participants work in small groups to identify threats, discuss risks and recommend preventive measures.
-
-## 8.5 Problem-Based Learning
-
-Participants are presented with realistic cybersecurity situations and required to determine appropriate responses.
-
-## 8.6 Practical Competency Assessment
-
-Participants demonstrate their ability to apply the skills acquired during the programme.
-
----
-
-# 9. PROGRAMME CONTENT AND SCOPE
-
-The programme covers ten major learning areas.
-
-| No. | Learning Area | Key Coverage |
-|---|---|---|
-| 1 | Introduction to Cybersecurity | Basic concepts, digital assets and security principles |
-| 2 | Common Cyber Threats | Malware, phishing, identity theft and social engineering |
-| 3 | Phishing and Online Scams | Suspicious messages, fraudulent websites and impersonation |
-| 4 | Password Security | Password creation, reuse and password management |
-| 5 | Multi-Factor Authentication | Authentication methods and account protection |
-| 6 | Email and Messaging Safety | Safe communication and attachment handling |
-| 7 | Smartphone and Computer Security | Device protection, updates and application permissions |
-| 8 | Safe Internet and Network Use | Browser safety, public Wi-Fi and secure connections |
-| 9 | Data Privacy and Information Protection | Personal data, sensitive information and responsible sharing |
-| 10 | Cyber Incident Identification and Reporting | Incident recognition, documentation and escalation |
-
-The programme focuses on awareness and foundational protective practices rather than advanced technical cybersecurity operations.
-
----
-
-# 10. PRACTICAL TRAINING ENVIRONMENT
-
-All practical exercises shall be conducted in a controlled physical training environment.
-
-The training environment should include:
-
-- Desktop computers or laptops.
-- Smartphones where available.
-- Projector and presentation equipment.
-- Internet connectivity where required.
-- Prepared cybersecurity demonstration materials.
-- Simulated suspicious emails and messages.
-- Synthetic datasets and fictional identities.
-- Printed laboratory workbooks.
-- Incident reporting templates.
-
-The academy shall ensure that all practical demonstrations are safe and appropriate for beginners.
-
-No real organisational accounts, private credentials or confidential records shall be required for the exercises.
-
----
-
-# 11. EXPECTED LEARNING OUTCOMES
-
-Upon successful completion, participants should demonstrate the following competencies.
-
-## 11.1 Cybersecurity Awareness
-
-Participants should understand basic cybersecurity concepts and identify common digital threats.
-
-## 11.2 Threat Recognition
-
-Participants should recognise common indicators of phishing, online scams, suspicious websites and social engineering.
-
-## 11.3 Account Protection
-
-Participants should demonstrate strong password practices and understand multi-factor authentication.
-
-## 11.4 Device Protection
-
-Participants should identify and apply basic security settings on smartphones and computers.
-
-## 11.5 Safe Digital Behaviour
-
-Participants should demonstrate responsible internet browsing, safe communication and appropriate information-sharing practices.
-
-## 11.6 Data Protection
-
-Participants should recognise personal and sensitive information and apply basic protective measures.
-
-## 11.7 Incident Response Awareness
-
-Participants should recognise possible cybersecurity incidents, document relevant observations and report concerns through appropriate channels.
-
----
-
-# 12. ASSESSMENT AND EVALUATION
-
-The programme will use practical competency-based assessment.
-
-| Assessment Component | Weight |
-|---|---:|
-| Practical Laboratory Exercises | 40% |
-| Individual Practical Assessment | 30% |
-| Integrated Group Challenge | 20% |
-| Participation and Documentation | 10% |
-| Total | 100% |
-
-A diagnostic pre-training assessment shall be conducted to determine participants' initial awareness.
-
-A post-training assessment shall be administered to evaluate learning improvement.
-
-Assessment activities shall be designed for absolute beginners and shall not depend on programming, advanced computer operations or specialist technical knowledge.
-
----
-
-# 13. TRAINING DELIVERABLES
-
-The academy shall provide the following deliverables, subject to the training agreement with the client:
-
-1. Approved training curriculum.
-2. Facilitator-led classroom instruction.
-3. Practical laboratory demonstrations.
-4. Participant training workbook.
-5. Printed or electronic learning materials.
-6. Practical assessment activities.
-7. Attendance documentation.
-8. Participant feedback forms.
-9. Training completion report.
-10. Certificates for eligible participants.
-
-For institutional engagements, an additional management summary may be prepared to document training outcomes and recommend further cybersecurity awareness initiatives.
-
----
-
-# 14. ETHICAL, LEGAL AND PROFESSIONAL CONSIDERATIONS
-
-All activities must be conducted in accordance with applicable laws, professional ethics and responsible cybersecurity practices.
-
-The programme shall observe the following requirements:
-
-- Respect participants' privacy and confidentiality.
-- Avoid collecting real passwords, OTPs or banking information.
-- Use fictional identities and synthetic training data.
-- Avoid unauthorised access to accounts and systems.
-- Do not conduct phishing campaigns against real individuals.
-- Do not test organisational systems without documented authorisation.
-- Use prepared demonstration materials for security exercises.
-- Report suspected security incidents through appropriate channels.
-- Observe applicable personal data protection requirements.
-
-The programme is intended to promote cybersecurity awareness and responsible digital citizenship.
-
----
-
-# 15. INSTITUTIONAL VALUE AND BENEFITS
-
-Organisations that engage ALGURAWY CYBERHUB ACADEMY may benefit from:
-
-1. Improved employee cybersecurity awareness.
-2. Better recognition of phishing and social engineering.
-3. Reduced exposure to common human-related security risks.
-4. Improved password and account protection practices.
-5. More responsible handling of organisational information.
-6. Better understanding of basic cybersecurity incident reporting.
-7. Improved digital safety practices among employees.
-8. A foundation for developing an organisational cybersecurity awareness culture.
-
-The training should be considered one component of an organisation's broader cybersecurity and information governance programme.
-
-It does not replace technical security controls, professional security assessments or formal organisational policies.
-
----
-
-# 16. PROGRAMME LIMITATIONS
-
-This programme is an introductory cybersecurity awareness and digital safety course.
-
-It does not provide advanced professional training in:
-
-- Penetration testing.
-- Malware analysis.
-- Advanced digital forensics.
-- Security operations centre administration.
-- Advanced network security engineering.
-- Incident response investigations.
-- Software exploitation.
-- Security architecture design.
-
-Participants interested in these areas may progress to relevant specialist programmes offered by ALGURAWY CYBERHUB ACADEMY.
-
----
-
-# 17. PROGRAMME OWNERSHIP AND ADMINISTRATION
-
-**Programme Owner:** ALGURAWY CYBERHUB ACADEMY
-
-**Parent Organisation:** ALGURAWY CYBERHUB SOLUTIONS LTD
-
-**Programme Code:** ACH-TRN-001
-
-**Training Division:** Cybersecurity Awareness and Digital Safety
-
-**Training Philosophy:** LEARN · BUILD · SECURE
-
----
-
-# 18. DOCUMENT CONTROL
-
-| Document Attribute | Details |
+| Field | Details |
 |---|---|
 | Document Title | Programme Overview |
-| Programme Code | ACH-TRN-001 |
-| Document Version | 1.0 |
-| Document Status | Initial Development |
-| Document Owner | ALGURAWY CYBERHUB ACADEMY |
-| Review Frequency | Before each major programme revision |
-| Approval Authority | ALGURAWY CYBERHUB SOLUTIONS LTD |
-
----
-
-**END OF DOCUMENT**
-
-ALGURAWY CYBERHUB ACADEMY  
-Practical Skills. Safer Digital Communities.
+| Document Code | ACH-TRN-001-DOC-001 |
+| Version | 2.0 |
+| Status | Revised Programme Document |
+| Owner | ALGURAWY CYBERHUB ACADEMY |
+| Parent Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
+| Review Cycle | Annual or when significant programme changes occur |
