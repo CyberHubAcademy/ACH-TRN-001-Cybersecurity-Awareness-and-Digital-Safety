@@ -1,436 +1,269 @@
 
-# TRAINING METHODOLOGY AND DELIVERY FRAMEWORK
+# ALGURAWY CYBERHUB ACADEMY
 
-## ALGURAWY CYBERHUB ACADEMY
+# TWO-DAY TRAINING TIMETABLE
 
-**Programme Code:** ACH-TRN-001  
-**Programme Title:** Cybersecurity Awareness and Digital Safety  
-**Duration:** 2 Working Days  
-**Delivery Mode:** 100% Physical, Face-to-Face  
-**Programme Level:** Beginner  
-**Target Audience:** Participants with zero or limited IT and cybersecurity background  
-**Training Approach:** Approximately 80% Practical and 20% Theory  
-**Version:** 1.0
+## Cybersecurity Awareness, Digital Literacy and Workplace Productivity
 
----
-
-## 1. INTRODUCTION
-
-This document establishes the instructional methodology and delivery standards for the Cybersecurity Awareness and Digital Safety programme.
-
-It provides guidance to facilitators on how to introduce cybersecurity concepts, demonstrate practical security activities, supervise participants, evaluate learning outcomes and maintain a safe learning environment.
-
-The programme is designed for participants without prior IT or cybersecurity knowledge. Consequently, all teaching activities must use accessible language, familiar examples and guided practical demonstrations.
-
-The methodology prioritises practical participation over lengthy theoretical presentations.
-
-## 2. TRAINING PHILOSOPHY
-
-ALGURAWY CYBERHUB ACADEMY adopts a participant-centred, practice-oriented training philosophy.
-
-The programme is based on the following principles:
-
-1. **Learning by Doing:** Participants should perform practical activities rather than only listen to lectures.
-2. **Beginner Accessibility:** Every topic should be explained in language understandable to non-technical participants.
-3. **Demonstration Before Practice:** Facilitators should demonstrate activities before asking participants to perform them.
-4. **Progressive Learning:** Activities should move from simple awareness to practical application and decision-making.
-5. **Real-World Relevance:** Examples should reflect everyday digital activities and workplace responsibilities.
-6. **Ethical Practice:** All exercises must respect privacy, authorisation and applicable laws.
-7. **Inclusive Participation:** Participants without personal devices should have access to shared or academy-provided equipment.
-8. **Competency-Based Assessment:** Learning should be measured through observable practical performance.
-
-## 3. TRAINING DELIVERY MODEL
-
-The programme follows a blended instructional model combining short explanations, instructor demonstrations, guided practice, individual activities and collaborative exercises.
-
-| Delivery Component | Recommended Allocation |
-|---|---:|
-| Short theoretical explanations | 20% |
-| Instructor demonstrations | 20% |
-| Guided practical exercises | 35% |
-| Individual and group activities | 15% |
-| Practical assessment and feedback | 10% |
-| **Total** | **100%** |
-
-The facilitator should avoid allowing theoretical presentations to dominate the programme.
-
-## 4. INSTRUCTIONAL METHODS
-
-### 4.1 Short Interactive Lectures
-
-Facilitators should introduce each topic through short explanations.
-
-Recommended duration:
-
-- 10–15 minutes for simple topics.
-- 15–25 minutes for more complex topics.
-
-Lectures should:
-
-- Introduce the topic.
-- Explain essential terminology.
-- Present familiar examples.
-- Explain the importance of the topic.
-- Prepare participants for the practical exercise.
-
-Avoid excessive technical terminology and unnecessary theoretical detail.
-
-### 4.2 Instructor Demonstrations
-
-The facilitator should demonstrate each important practical activity using a projector or visible training device.
-
-Demonstrations should follow this sequence:
-
-1. Introduce the practical task.
-2. Explain what participants will achieve.
-3. Show the required device or application.
-4. Perform the activity step by step.
-5. Explain important observations.
-6. Identify common mistakes.
-7. Invite questions.
-8. Allow participants to repeat the activity.
-
-Demonstrations must use synthetic information and authorised training accounts.
-
-### 4.3 Guided Practical Exercises
-
-Participants should perform activities using their own devices, shared equipment or academy-provided training devices.
-
-The facilitator should:
-
-- Provide clear instructions.
-- Explain each step.
-- Observe participant progress.
-- Assist participants experiencing difficulties.
-- Encourage questions.
-- Verify that the expected learning outcome has been achieved.
-
-Each laboratory should include an identifiable practical output.
-
-### 4.4 Individual Practical Activities
-
-Individual activities are used to assess whether participants can independently apply the skills introduced during training.
-
-Examples include:
-
-- Evaluating sample passwords.
-- Identifying suspicious messages.
-- Inspecting device security settings.
-- Classifying information.
-- Completing an incident report.
-
-### 4.5 Group-Based Learning
-
-Participants should occasionally work in small groups of 3–5.
-
-Group activities may include:
-
-- Analysing a simulated phishing message.
-- Identifying suspicious online behaviour.
-- Evaluating an organisational cybersecurity scenario.
-- Discussing appropriate incident responses.
-- Completing the integrated practical challenge.
-
-Every group member should contribute to the activity.
-
-### 4.6 Scenario-Based Learning
-
-Scenario-based learning introduces realistic but simulated situations requiring participants to make cybersecurity decisions.
-
-Example:
-
-A staff member receives an email claiming that their organisation's email account will be suspended unless they immediately verify their password.
-
-Participants should:
-
-1. Identify the warning signs.
-2. Explain why the message may be suspicious.
-3. Determine what action should be avoided.
-4. Recommend a safe response.
-5. Identify the appropriate reporting channel.
-
-Scenarios must not involve actual attacks against participants or external systems.
-
-## 5. STANDARD LABORATORY DELIVERY PROCEDURE
-
-Every practical laboratory should follow a consistent delivery structure.
-
-| Stage | Facilitator Activity | Participant Activity |
-|---|---|---|
-| 1. Introduction | Explain the purpose of the exercise. | Listen and ask questions. |
-| 2. Safety Briefing | Explain applicable ethical and safety rules. | Observe instructions. |
-| 3. Demonstration | Demonstrate the activity. | Observe the procedure. |
-| 4. Guided Practice | Provide step-by-step instructions. | Perform the activity. |
-| 5. Observation | Monitor performance and provide support. | Complete the practical task. |
-| 6. Verification | Check the expected result. | Present practical output. |
-| 7. Reflection | Discuss observations and mistakes. | Explain what was learned. |
-| 8. Documentation | Record completion and assessment evidence. | Complete the required worksheet. |
-
-### Minimum Laboratory Documentation
-
-Each laboratory should contain:
-
-- Laboratory code and title.
-- Learning objective.
-- Estimated duration.
-- Required materials.
-- Safety and ethical considerations.
-- Background explanation.
-- Step-by-step instructions.
-- Expected results.
-- Practical questions.
-- Assessment criteria.
-- Facilitator guidance.
-
-## 6. BEGINNER-FRIENDLY INSTRUCTIONAL REQUIREMENTS
-
-Because the programme targets participants without IT backgrounds, facilitators must:
-
-1. Explain technical words before using them repeatedly.
-2. Use everyday examples.
-3. Avoid assuming that participants understand computer terminology.
-4. Demonstrate unfamiliar operations slowly.
-5. Provide printed instructions where necessary.
-6. Repeat important procedures when required.
-7. Encourage participants to ask questions.
-8. Allow sufficient time for practical activities.
-9. Avoid embarrassing participants who require additional assistance.
-10. Provide alternatives for participants using different devices.
-
-For example, instead of beginning with the technical definition of phishing, the facilitator may explain:
-
-"Phishing is when someone sends a fake message pretending to be a trusted organisation or person to trick you into revealing information or taking an unsafe action."
-
-## 7. PARTICIPANT ENGAGEMENT STRATEGIES
-
-Facilitators should maintain active participant engagement through:
-
-- Opening questions.
-- Short cybersecurity scenarios.
-- Practical demonstrations.
-- Individual exercises.
-- Small-group discussions.
-- Experience-sharing sessions.
-- Short knowledge checks.
-- Practical competitions.
-- Final challenge activities.
-
-Participants should be encouraged to relate cybersecurity concepts to their personal and professional digital experiences without disclosing confidential information.
-
-## 8. ASSESSMENT METHODOLOGY
-
-Assessment should focus on practical competence and understanding.
-
-### 8.1 Diagnostic Assessment
-
-A short pre-training assessment should establish participants' initial cybersecurity awareness.
-
-The assessment is diagnostic and should not contribute to the final competency score.
-
-### 8.2 Formative Assessment
-
-Facilitators should continuously evaluate understanding through:
-
-- Oral questions.
-- Practical observations.
-- Laboratory exercises.
-- Group activities.
-- Short knowledge checks.
-- Review of participant worksheets.
-
-### 8.3 Summative Assessment
-
-The final assessment should evaluate participants' ability to apply the skills acquired during the programme.
-
-Recommended weighting:
-
-| Assessment Component | Weight |
-|---|---:|
-| Laboratory Exercises | 40% |
-| Individual Practical Assessment | 30% |
-| Integrated Group Challenge | 20% |
-| Participation and Practical Documentation | 10% |
-| **Total** | **100%** |
-
-### 8.4 Assessment Principles
-
-Assessment should be:
-
-- Fair.
-- Consistent.
-- Transparent.
-- Practical.
-- Appropriate for beginners.
-- Based on measurable learning outcomes.
-
-Participants should understand the assessment requirements before activities begin.
-
-## 9. FACILITATOR RESPONSIBILITIES
-
-The lead facilitator is responsible for:
-
-1. Preparing training materials.
-2. Reviewing the programme curriculum.
-3. Preparing practical demonstration materials.
-4. Explaining safety and ethical requirements.
-5. Delivering instructional sessions.
-6. Demonstrating laboratory procedures.
-7. Supervising participant activities.
-8. Evaluating practical performance.
-9. Providing constructive feedback.
-10. Maintaining appropriate training records.
-11. Ensuring that learning objectives are covered.
-12. Completing the facilitator's post-training report.
-
-## 10. LABORATORY ASSISTANT RESPONSIBILITIES
-
-The laboratory assistant supports practical training delivery.
-
-Responsibilities include:
-
-- Preparing training computers and devices.
-- Checking software and application availability.
-- Assisting participants with technical difficulties.
-- Supporting individual and group practical activities.
-- Maintaining a safe training environment.
-- Helping collect completed practical worksheets.
-- Reporting technical issues to the lead facilitator.
-
-The laboratory assistant must not access participants' personal accounts, passwords or private information.
-
-## 11. TRAINING ENVIRONMENT
-
-The physical training environment should provide:
-
-- Adequate seating and workspace.
-- Good lighting and ventilation.
-- Projector or large display.
-- Reliable power supply.
-- Appropriate electrical connections.
-- Training computers or shared devices.
-- Internet connectivity where available.
-- Whiteboard or flip chart.
-- Printed participant workbooks.
-- Practical exercise materials.
-
-The academy should ensure that participants can clearly observe demonstrations.
-
-## 12. DIGITAL INCLUSION
-
-The programme must remain accessible to participants with different levels of digital literacy.
-
-Where a participant cannot operate a particular device independently:
-
-1. Provide a simple explanation.
-2. Demonstrate the procedure.
-3. Allow guided practice.
-4. Pair the participant with another learner where appropriate.
-5. Provide additional support.
-6. Confirm that the participant understands the security principle.
-
-The academy should provide shared or loaned equipment where available.
-
-## 13. ETHICAL AND SAFETY PROCEDURES
-
-All activities must be conducted within an authorised training environment.
-
-The following rules apply:
-
-- Do not request actual passwords or OTPs.
-- Do not ask participants to disclose personal account credentials.
-- Do not access personal devices without permission.
-- Do not test external websites or networks.
-- Do not launch phishing messages against real users.
-- Do not execute suspicious files.
-- Do not collect unnecessary personal information.
-- Use synthetic data and demonstration accounts.
-- Obtain appropriate permission before using any organisational example.
-- Stop any activity that could expose confidential information or compromise a device.
-
-If an accidental exposure occurs, the facilitator should stop the activity, protect the affected information and follow the academy's incident reporting procedure.
-
-## 14. POST-TRAINING EVALUATION
-
-At the end of the programme, participants should complete a feedback exercise.
-
-Evaluation should consider:
-
-- Relevance of the training.
-- Clarity of explanations.
-- Quality of practical exercises.
-- Facilitator effectiveness.
-- Availability of training equipment.
-- Time allocation.
-- Confidence gained.
-- Areas requiring improvement.
-
-The training coordinator should compile feedback for programme quality assurance.
-
-## 15. TRAINING QUALITY ASSURANCE
-
-ALGURAWY CYBERHUB ACADEMY should maintain consistent delivery standards by:
-
-1. Using approved programme documentation.
-2. Ensuring facilitators understand the curriculum.
-3. Maintaining standardised laboratory instructions.
-4. Using consistent assessment criteria.
-5. Documenting participant attendance.
-6. Recording practical assessment results.
-7. Collecting participant feedback.
-8. Reviewing training reports.
-9. Updating materials when necessary.
-10. Conducting periodic facilitator reviews.
-
-## 16. STANDARD TRAINING DELIVERY CHECKLIST
-
-Before training:
-
-- [ ] Review the programme curriculum.
-- [ ] Review the facilitator manual.
-- [ ] Prepare lecture materials.
-- [ ] Prepare all laboratory exercises.
-- [ ] Test training computers and devices.
-- [ ] Check projector and power supply.
-- [ ] Prepare participant workbooks.
-- [ ] Prepare assessment materials.
-- [ ] Prepare synthetic demonstration data.
-- [ ] Confirm participant registration.
-
-During training:
-
-- [ ] Explain learning objectives.
-- [ ] Deliver short instructional sessions.
-- [ ] Demonstrate practical activities.
-- [ ] Supervise participant exercises.
-- [ ] Observe practical performance.
-- [ ] Provide feedback.
-- [ ] Maintain attendance records.
-- [ ] Enforce ethical and safety requirements.
-
-After training:
-
-- [ ] Complete practical assessments.
-- [ ] Conduct post-training assessment.
-- [ ] Collect participant feedback.
-- [ ] Review attendance records.
-- [ ] Prepare the training report.
-- [ ] Document improvement recommendations.
-- [ ] Process certificates according to academy policy.
-
-## 17. DOCUMENT CONTROL
-
-| Field | Description |
+| Document Information | Details |
 |---|---|
-| Document Title | Training Methodology and Delivery Framework |
 | Programme Code | ACH-TRN-001 |
-| Programme Title | Cybersecurity Awareness and Digital Safety |
-| Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
-| Training Division | ALGURAWY CYBERHUB ACADEMY |
-| Version | 1.0 |
-| Status | Programme Development |
-| Review Cycle | Annually or when delivery requirements change |
+| Document Code | ACH-TRN-001-DOC-004 |
+| Programme Duration | 2 Working Days |
+| Daily Training Time | 9:00 AM – 4:00 PM |
+| Training Format | Physical, Face-to-Face |
+| Programme Level | Beginner / Foundation |
+| Training Provider | ALGURAWY CYBERHUB ACADEMY |
+| Version | 2.0 |
 
 ---
 
-**ALGURAWY CYBERHUB ACADEMY**  
-*Learn · Build · Secure*
+# 1. TIMETABLE OVERVIEW
+
+The programme is delivered over two consecutive training days.
+
+The timetable provides a structured balance of:
+
+- Facilitator-led instruction.
+- Live demonstrations.
+- Guided practical laboratories.
+- Individual practical activities.
+- Group exercises.
+- Knowledge assessment.
+- Practical evaluation.
+- Participant feedback.
+
+Each training day runs from 9:00 AM to 4:00 PM.
+
+The programme provides approximately six instructional hours per day, excluding registration, breaks, lunch and closing activities.
+
+## Programme Learning Sequence
+
+| Day | Theme | Primary Learning Focus |
+|---|---|---|
+| Day 1 | Digital Literacy, Productivity and Cloud Collaboration | Developing practical digital workplace skills |
+| Day 2 | Cybersecurity Awareness and Digital Safety | Protecting accounts, devices and information |
+
+---
+
+# 2. DAY 1 TRAINING TIMETABLE
+
+# DAY 1: DIGITAL LITERACY, PRODUCTIVITY AND CLOUD COLLABORATION
+
+**Theme:** Using Digital Tools Effectively in Modern Workplaces.
+
+**Training Time:** 9:00 AM – 4:00 PM
+
+| Time | Duration | Session | Activities and Expected Outputs |
+|---|---:|---|---|
+| 9:00–9:30 | 30 min | Registration and Orientation | Participant registration, introduction, programme expectations and digital readiness assessment. |
+| 9:30–10:00 | 30 min | Module 01: Digital Literacy Fundamentals | Introduction to computers, smartphones, operating systems, files, folders and digital services. |
+| 10:00–10:30 | 30 min | LAB-001: Digital Workspace and File Management | Participants create folders, organise sample documents, rename files and manage downloads. |
+| 10:30–10:45 | 15 min | Morning Break | Refreshments and personal break. |
+| 10:45–11:15 | 30 min | Module 02: Cloud Computing and Collaboration | Introduction to cloud storage, Google Drive, file sharing and collaboration permissions. |
+| 11:15–11:45 | 30 min | LAB-002: Cloud Storage and Collaboration | Participants upload documents, organise cloud folders and practise controlled document sharing. |
+| 11:45–12:15 | 30 min | Module 03: Professional Document Creation | Introduction to Google Docs and Microsoft Word, document formatting and workplace correspondence. |
+| 12:15–12:45 | 30 min | LAB-003: Professional Document Creation | Participants prepare and format a workplace memorandum or administrative letter. |
+| 12:45–1:45 | 60 min | Lunch Break | Lunch and personal break. |
+| 1:45–2:15 | 30 min | Module 04: Spreadsheet and Basic Data Analysis | Introduction to spreadsheets, data entry, formatting and basic formulas. |
+| 2:15–2:45 | 30 min | LAB-004: Spreadsheet and Basic Data Analysis | Participants create an attendance spreadsheet and perform basic calculations. |
+| 2:45–3:00 | 15 min | Module 05: Professional Presentation Development | Introduction to Google Slides and Microsoft PowerPoint. |
+| 3:00–3:20 | 20 min | LAB-005: Professional Presentation Development | Participants prepare a short presentation using a structured slide layout. |
+| 3:20–3:35 | 15 min | Module 06: Digital Forms and Data Collection | Introduction to Google Forms and digital registration. |
+| 3:35–3:50 | 15 min | LAB-006: Google Forms and Digital Data Collection | Participants create a simple registration form and inspect sample responses. |
+| 3:50–4:00 | 10 min | Day 1 Review and Assignment | Review of key learning points, submission of practical outputs and preparation for Day 2. |
+
+## DAY 1 EXPECTED OUTPUTS
+
+By the end of Day 1, each participant should have completed or contributed to:
+
+1. A structured digital workspace.
+2. An organised cloud folder.
+3. A professionally formatted document.
+4. A basic spreadsheet containing formulas.
+5. A short professional presentation.
+6. A digital registration or feedback form.
+
+The facilitator should review practical outputs before participants leave.
+
+---
+
+# 3. DAY 2 TRAINING TIMETABLE
+
+# DAY 2: CYBERSECURITY AWARENESS AND DIGITAL SAFETY
+
+**Theme:** Protecting Digital Accounts, Devices, Information and Workplace Activities.
+
+**Training Time:** 9:00 AM – 4:00 PM
+
+| Time | Duration | Session | Activities and Expected Outputs |
+|---|---:|---|---|
+| 9:00–9:20 | 20 min | Welcome and Day 1 Recap | Review of digital productivity activities and introduction to cybersecurity awareness. |
+| 9:20–9:50 | 30 min | Module 07: Introduction to Cybersecurity | Introduction to digital assets, cybersecurity threats, vulnerabilities and everyday risks. |
+| 9:50–10:20 | 30 min | LAB-007: Understanding Digital Threats | Participants identify digital assets and examine fictional threat scenarios. |
+| 10:20–10:35 | 15 min | Morning Break | Refreshments and personal break. |
+| 10:35–11:05 | 30 min | Module 08: Password Security and Account Protection | Password strength, passphrases, password managers and multi-factor authentication. |
+| 11:05–11:35 | 30 min | LAB-008: Password Security and Account Protection | Participants assess fictional passwords and complete an account security exercise. |
+| 11:35–12:05 | 30 min | Module 09: Phishing and Online Scam Detection | Introduction to phishing, SMS scams, WhatsApp fraud and suspicious websites. |
+| 12:05–12:35 | 30 min | LAB-009: Phishing and Online Scam Detection | Participants investigate simulated suspicious communications and identify warning signs. |
+| 12:35–1:35 | 60 min | Lunch Break | Lunch and personal break. |
+| 1:35–2:05 | 30 min | Module 10: Smartphone and Computer Security | Device protection, screen locks, software updates and application permissions. |
+| 2:05–2:35 | 30 min | LAB-010: Smartphone and Computer Security | Participants inspect basic device security and privacy settings. |
+| 2:35–2:50 | 15 min | Module 11: Safe Internet Browsing and Data Protection | Website identification, safe browsing, information classification and document sharing. |
+| 2:50–3:10 | 20 min | LAB-011: Safe Internet Browsing and Data Protection | Participants inspect sample website addresses and complete an information-sharing exercise. |
+| 3:10–3:25 | 15 min | Module 12: Cyber Incident Reporting and Response | Introduction to cybersecurity incidents and appropriate reporting procedures. |
+| 3:25–3:45 | 20 min | LAB-012: Cyber Incident Reporting and Response | Participants respond to a simulated workplace incident and prepare a basic report. |
+| 3:45–4:00 | 15 min | Final Assessment and Closing | Post-training assessment, participant feedback, certificate instructions and closing remarks. |
+
+## DAY 2 EXPECTED OUTPUTS
+
+By the end of Day 2, participants should have completed:
+
+1. A digital asset and threat identification worksheet.
+2. A password and account security checklist.
+3. A phishing and scam identification worksheet.
+4. A smartphone or computer security inspection checklist.
+5. A safe browsing and information protection checklist.
+6. A simulated cybersecurity incident report.
+
+---
+
+# 4. DAILY FACILITATOR RESPONSIBILITIES
+
+## 4.1 Before Training
+
+The lead facilitator should:
+
+- Review the programme curriculum and learning objectives.
+- Confirm the training venue and equipment.
+- Test the projector and internet connectivity.
+- Verify that demonstration accounts and sample files are ready.
+- Prepare synthetic datasets and practical exercises.
+- Confirm participant attendance arrangements.
+- Ensure that all required training materials are available.
+
+The laboratory assistant should:
+
+- Check participant computers.
+- Confirm application availability.
+- Test cloud access where internet connectivity is required.
+- Prepare offline alternatives.
+- Arrange practical materials and supporting equipment.
+
+## 4.2 During Training
+
+The lead facilitator should:
+
+- Explain each topic using beginner-friendly language.
+- Demonstrate the task before participants begin.
+- Provide clear practical instructions.
+- Monitor participant progress.
+- Correct misunderstandings.
+- Encourage questions and collaboration.
+- Ensure ethical and safe use of digital tools.
+
+The laboratory assistant should:
+
+- Support participants experiencing technical difficulties.
+- Help configure devices where necessary.
+- Assist with practical submissions.
+- Monitor laboratory activities.
+- Escalate technical issues to the lead facilitator.
+
+## 4.3 After Training
+
+The training team should:
+
+- Collect completed assessment materials.
+- Review practical outputs.
+- Record participant attendance.
+- Administer participant feedback.
+- Evaluate learning outcomes.
+- Document delivery challenges.
+- Prepare the training report.
+
+---
+
+# 5. TRAINING DELIVERY GUIDELINES
+
+## 5.1 Demonstration-First Approach
+
+Every practical laboratory should begin with a facilitator demonstration.
+
+Participants should observe the complete task before attempting the exercise independently.
+
+## 5.2 Guided Practical Sessions
+
+Participants should follow the instructions in the participant workbook while the facilitator and laboratory assistant provide support.
+
+## 5.3 Independent Practice
+
+Participants should be given opportunities to complete selected activities without direct assistance.
+
+## 5.4 Group Learning
+
+Group exercises should encourage collaboration, discussion and practical problem-solving.
+
+## 5.5 Time Management
+
+Facilitators should:
+
+- Avoid lengthy theoretical explanations.
+- Keep demonstrations focused.
+- Prioritise essential learning outcomes.
+- Use prepared files and datasets.
+- Provide offline alternatives where connectivity is unreliable.
+- Avoid allowing one participant's technical difficulty to delay the entire class.
+
+---
+
+# 6. TIMETABLE ADAPTATION
+
+The timetable is a standard delivery template and may be adjusted according to:
+
+- Participant digital experience.
+- Available equipment.
+- Internet connectivity.
+- Organisational training requirements.
+- Class size.
+- Accessibility requirements.
+
+However, any adjustment should preserve the essential learning outcomes of both training days.
+
+If participants have little computer experience, additional time should be allocated to digital workspace management, file handling and basic computer navigation.
+
+If internet access is unreliable, facilitators should use prepared offline files and locally available demonstration materials.
+
+---
+
+# 7. TIMETABLE QUALITY ASSURANCE
+
+Before each delivery, the training coordinator should confirm that:
+
+1. All twelve modules have been scheduled.
+2. All twelve practical laboratories have been prepared.
+3. Required software and devices are available.
+4. Demonstration materials have been tested.
+5. Assessment instruments are ready.
+6. Facilitators understand their assigned responsibilities.
+7. Breaks and lunch periods are respected.
+8. Practical outputs can be completed within the available time.
+
+---
+
+# 8. DOCUMENT CONTROL
+
+| Field | Details |
+|---|---|
+| Document Title | Two-Day Training Timetable |
+| Document Code | ACH-TRN-001-DOC-004 |
+| Version | 2.0 |
+| Status | Revised |
+| Programme Code | ACH-TRN-001 |
+| Owner | ALGURAWY CYBERHUB ACADEMY |
+| Parent Organisation | ALGURAWY CYBERHUB SOLUTIONS LTD |
+| Review Cycle | Annual or when significant programme changes occur |
+
+**Programme Philosophy:**
+
+LEARN DIGITAL SKILLS. WORK PRODUCTIVELY. COLLABORATE EFFECTIVELY. STAY CYBER SECURE.
